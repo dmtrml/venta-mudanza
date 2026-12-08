@@ -2,7 +2,7 @@
   "config": {
     "whatsapp": "5491132471322",
     "telegram": "imdmtrv",
-    "actualizado": "2026-11-23",
+    "actualizado": "2026-12-08",
     "nuevo_fecha": "2026-11",
     "usdt": 1670
   },
@@ -47,21 +47,21 @@
     {
       "id": "05",
       "cat": "bebe",
-      "precio": 190000,
+      "precio": 185000,
       "status": "disponible",
-      "fotos": 11,
+      "fotos": 15,
       "visible": true,
       "titulo": {
-        "es": "Cochecito Carestino London 3 en 1 con moisés y huevito",
-        "ru": "Коляска Carestino London 3 в 1 с люлькой и автокреслом"
+        "es": "Cochecito Carestino London 3 en 1 + hamaca de regalo",
+        "ru": "Коляска Carestino London 3 в 1 + гамак в подарок"
       },
       "estado": {
         "es": "Buen estado",
         "ru": "Хорошее"
       },
       "desc": {
-        "es": "Cochecito Carestino London 3 en 1: asiento, moisés y huevito, las tres partes completas. Incluye cobertor de lluvia. Buen estado: tiene señales de uso, nada que afecte su funcionamiento.",
-        "ru": "Коляска 3 в 1 Carestino London: прогулочный блок, люлька и автокресло-переноска, все три части на месте. В комплекте дождевик. Состояние хорошее: есть следы использования, на работу ничего не влияет."
+        "es": "Cochecito Carestino London 3 en 1: asiento, moisés y huevito, las tres partes completas. Incluye cobertor de lluvia. Buen estado: tiene señales de uso, nada que afecte su funcionamiento. De regalo: hamaca colgante de tela para bebé, con barra de madera y cadena para colgar (últimas fotos).",
+        "ru": "Коляска 3 в 1 Carestino London: прогулочный блок, люлька и автокресло-переноска, все три части на месте. В комплекте дождевик. Состояние хорошее: есть следы использования, на работу ничего не влияет. В подарок подвесной тканевый гамак для малыша с деревянной перекладиной и цепью для подвеса (последние фото)."
       },
       "medidas": "85×50×40 + 85×40×25 + 70×45×60",
       "peso": 20,
@@ -73,21 +73,21 @@
     {
       "id": "22",
       "cat": "bebe",
-      "precio": 60000,
+      "precio": 55000,
       "status": "disponible",
-      "fotos": 3,
+      "fotos": 5,
       "visible": true,
       "titulo": {
-        "es": "Set de psicomotricidad: escalera de 3 escalones + rampa + juguetes de regalo",
-        "ru": "Мягкие модули: лесенка из 3 ступеней + горка + игрушки в подарок"
+        "es": "Set de psicomotricidad: escalera + rampa + tren y juguetes de regalo",
+        "ru": "Мягкие модули: лесенка + горка + паровозик и игрушки в подарок"
       },
       "estado": {
         "es": "Muy buen estado",
         "ru": "Хорошее"
       },
       "desc": {
-        "es": "Set de dos módulos blandos de goma espuma: escalera de tres escalones (rosa terracota) y rampa (superficie turquesa, laterales beige). Muy buen estado. De regalo, juguetes: bowling de plástico, libros infantiles, cubo Rubik, tubos sensoriales extensibles y varios juguetes chicos.",
-        "ru": "Набор из двух мягких модулей: трёхступенчатая лесенка (терракотово-розовая) и наклонная горка (бирюзовый верх, бежевые боковины). Состояние хорошее. В подарок игрушки: пластиковый боулинг, детские книжки, кубик Рубика, растягивающиеся трубки-поп-тьюбы и разные мелкие игрушки."
+        "es": "Set de dos módulos blandos de goma espuma: escalera de tres escalones (rosa terracota) y rampa (superficie turquesa, laterales beige). Muy buen estado. De regalo, juguetes: tren de arrastre con vagón encastre y bloques (últimas fotos), bowling de plástico, libros infantiles, cubo Rubik, tubos sensoriales extensibles y varios juguetes chicos.",
+        "ru": "Набор из двух мягких модулей: трёхступенчатая лесенка (терракотово-розовая) и наклонная горка (бирюзовый верх, бежевые боковины). Состояние хорошее. В подарок игрушки: паровозик с вагоном-сортером и фигурками (последние фото), пластиковый боулинг, детские книжки, кубик Рубика, растягивающиеся трубки-поп-тьюбы и разные мелкие игрушки."
       },
       "nuevo": 145000,
       "nuevo_similar": true,
@@ -99,7 +99,7 @@
     {
       "id": "57",
       "cat": "bebe",
-      "precio": 35000,
+      "precio": 30000,
       "status": "disponible",
       "fotos": 3,
       "visible": true,
@@ -156,19 +156,19 @@
       "cat": "bebe",
       "precio": 30000,
       "status": "disponible",
-      "fotos": 3,
+      "fotos": 11,
       "visible": true,
       "titulo": {
-        "es": "Bañera plegable para bebé Carestino",
-        "ru": "Складная детская ванночка Carestino"
+        "es": "Bañera plegable Carestino + pizarra mágica y ropa de bebé de regalo",
+        "ru": "Складная ванночка Carestino + магнитная доска и лот одежды в подарок"
       },
       "estado": {
         "es": "Con detalles de uso",
         "ru": "Следы использования"
       },
       "desc": {
-        "es": "Bañera plegable Carestino, versión anterior, similar a la actual Bañera Plegable con Soporte Aguamarina. Tiene señales de uso que no afectan su funcionamiento.",
-        "ru": "Складная детская ванночка Carestino предыдущей модели, похожа на нынешнюю Bañera Plegable con Soporte Aguamarina. Есть следы использования, на функциональность не влияют."
+        "es": "Bañera plegable Carestino, versión anterior, similar a la actual Bañera Plegable con Soporte Aguamarina. Tiene señales de uso que no afectan su funcionamiento. De regalo: pizarra mágica magnética (ranita) y lote de ropa de bebé talle 74 / 9 meses: 3 enteritos + zapatitos (ver fotos).",
+        "ru": "Складная детская ванночка Carestino предыдущей модели, похожа на нынешнюю Bañera Plegable con Soporte Aguamarina. Есть следы использования, на функциональность не влияют. В подарок магнитная доска для рисования «Лягушка» и лот детской одежды, размер 74 / 9 мес.: 3 комбинезона + пинетки (см. фото)."
       },
       "medidas": "80×50×15",
       "peso": 3,
@@ -407,7 +407,7 @@
     {
       "id": "03",
       "cat": "electro",
-      "precio": 270000,
+      "precio": 250000,
       "status": "disponible",
       "fotos": 4,
       "visible": true,
@@ -752,7 +752,7 @@
     {
       "id": "16",
       "cat": "deportes",
-      "precio": 280000,
+      "precio": 250000,
       "status": "disponible",
       "fotos": 3,
       "visible": true,
@@ -806,7 +806,7 @@
     {
       "id": "40",
       "cat": "hogar",
-      "precio": 30000,
+      "precio": 25000,
       "status": "disponible",
       "fotos": 2,
       "visible": true,
