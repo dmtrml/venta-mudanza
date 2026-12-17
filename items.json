@@ -2,7 +2,7 @@
   "config": {
     "whatsapp": "5491132471322",
     "telegram": "imdmtrv",
-    "actualizado": "2026-12-09",
+    "actualizado": "2026-12-17",
     "nuevo_fecha": "2026-11",
     "usdt": 1670
   },
@@ -47,7 +47,7 @@
     {
       "id": "05",
       "cat": "bebe",
-      "precio": 185000,
+      "precio": 149000,
       "status": "disponible",
       "fotos": 15,
       "visible": true,
@@ -98,7 +98,7 @@
     {
       "id": "57",
       "cat": "bebe",
-      "precio": 30000,
+      "precio": 25000,
       "status": "disponible",
       "fotos": 3,
       "visible": true,
@@ -153,7 +153,7 @@
     {
       "id": "18",
       "cat": "bebe",
-      "precio": 30000,
+      "precio": 25000,
       "status": "disponible",
       "fotos": 11,
       "visible": true,
@@ -283,7 +283,7 @@
     {
       "id": "42",
       "cat": "bebe",
-      "precio": 35000,
+      "precio": 25000,
       "status": "disponible",
       "fotos": 3,
       "visible": true,
@@ -406,7 +406,7 @@
     {
       "id": "03",
       "cat": "electro",
-      "precio": 250000,
+      "precio": 190000,
       "status": "disponible",
       "fotos": 4,
       "visible": true,
@@ -485,7 +485,7 @@
     {
       "id": "20",
       "cat": "electro",
-      "precio": 15000,
+      "precio": 10000,
       "status": "disponible",
       "fotos": 1,
       "visible": true,
@@ -751,7 +751,7 @@
     {
       "id": "16",
       "cat": "deportes",
-      "precio": 250000,
+      "precio": 190000,
       "status": "disponible",
       "fotos": 3,
       "visible": true,
@@ -805,7 +805,7 @@
     {
       "id": "40",
       "cat": "hogar",
-      "precio": 25000,
+      "precio": 18000,
       "status": "disponible",
       "fotos": 2,
       "visible": true,
