@@ -174,7 +174,7 @@ var T = {
     video:'video', nuevo:'Nuevo hoy', off:'vs. nuevo', similar:'modelo similar', anio:'Comprado en', medidas:'Medidas', aprox:'aprox.', cm:'cm', kg:'kg',
     cadete:'Para el cadete', moto:'🛵 Entra en una moto', auto:'🚗 Necesita auto', prueba:'Prueba', probar:'✅ Se puede probar al retirar', links:'Modelo',
     meses:['ene.','feb.','mar.','abr.','may.','jun.','jul.','ago.','sep.','oct.','nov.','dic.'],
-    foot:function(d,r){return 'Precios en USDT; el monto en pesos es aproximado (1 USDT ≈ '+r.toLocaleString('es-AR')+' ARS). Actualizado: '+d+'. Lo vendido queda marcado como VENDIDO.'},
+    foot:function(d){return 'Precios en USDT. Actualizado: '+d+'. Lo vendido queda marcado como VENDIDO.'},
     fmt:function(n){return n.toLocaleString('es-AR')+' ARS'}
   },
   ru:{
@@ -189,7 +189,7 @@ var T = {
     video:'видео', nuevo:'Новый сейчас', off:'от нового', similar:'похожая модель', anio:'Куплено в', medidas:'Размеры', aprox:'примерно', cm:'см', kg:'кг',
     cadete:'Курьеру', moto:'🛵 Влезет в мото', auto:'🚗 Нужна машина', prueba:'Проверка', probar:'✅ Можно проверить при встрече', links:'Модель',
     meses:['янв.','фев.','мар.','апр.','мая','июн.','июл.','авг.','сен.','окт.','ноя.','дек.'],
-    foot:function(d,r){return 'Цены в USDT; сумма в песо примерная (1 USDT ≈ '+r.toLocaleString('ru-RU').replace(/\u00a0/g,' ')+' ARS). Обновлено: '+d+'. Проданное помечено ПРОДАНО.'},
+    foot:function(d){return 'Цены в USDT. Обновлено: '+d+'. Проданное помечено ПРОДАНО.'},
     fmt:function(n){return n.toLocaleString('ru-RU').replace(/ /g,' ')+' ARS'}
   }
 };
@@ -263,12 +263,11 @@ function waBtn(it,short){
 }
 function offPct(it){return (it.nuevo&&it.precio&&it.nuevo>it.precio&&it.status!=='vendido')?Math.round((1-it.precio/it.nuevo)*100):0}
 // Главная цена в USDT: поле usdt (фиксированное), иначе precio / config.usdt с округлением вверх.
-// Песо показываем мелко, для ориентира.
+// Песо на сайте не показываем (решение 17.12): precio в ARS нужен только для FB и скидки от нового.
 function usdtOf(it){var r=data.config.usdt;return it.usdt||(r&&it.precio?Math.ceil(it.precio/r):0)}
-function arsHtml(it){if(!it.precio||it.status==='vendido')return '';return '<span class="usdt" title="1 USDT ≈ '+data.config.usdt+' ARS">≈ '+t().fmt(it.precio)+'</span>'}
 function priceHtml(it){
   var p=offPct(it), u=usdtOf(it);
-  return '<div class="price '+it.status+'"><span class="amt">'+(u?u+' USDT':'')+'</span>'+arsHtml(it)+(it.nota?'<span class="note">'+esc(L(it.nota))+'</span>':'')+
+  return '<div class="price '+it.status+'"><span class="amt">'+(u?u+' USDT':'')+'</span>'+(it.nota?'<span class="note">'+esc(L(it.nota))+'</span>':'')+
     (p>=10?'<span class="off">−'+p+'% '+t().off+'</span>':'')+'</div>';
 }
 function ym(s){var d=(s||'').split('-');return d.length===2?t().meses[+d[1]-1]+' '+d[0]:''}
@@ -278,7 +277,7 @@ function whenHtml(it){return it.entrega&&it.status!=='vendido'?'<div class="when
 // Доп. строки карточки: цена нового, год покупки, габариты, курьер, проверка
 function extraKv(it){
   var h='';
-  if(it.nuevo&&it.status!=='vendido') h+='<dt>'+t().nuevo+'</dt><dd>≈ '+Math.ceil(it.nuevo/data.config.usdt)+' USDT <span class="src">('+t().fmt(it.nuevo)+', '+(it.nuevo_similar?t().similar+', ':'')+esc(it.nuevo_fuente||'Mercado Libre')+', '+esc(nuevoFecha())+')</span></dd>';
+  if(it.nuevo&&it.status!=='vendido') h+='<dt>'+t().nuevo+'</dt><dd>≈ '+Math.ceil(it.nuevo/data.config.usdt)+' USDT <span class="src">('+(it.nuevo_similar?t().similar+', ':'')+esc(it.nuevo_fuente||'Mercado Libre')+', '+esc(nuevoFecha())+')</span></dd>';
   if(it.anio) h+='<dt>'+t().anio+'</dt><dd>'+it.anio+'</dd>';
   if(it.medidas) h+='<dt>'+t().medidas+'</dt><dd>'+esc(it.medidas)+' '+t().cm+(it.peso?', '+String(it.peso).replace('.',',')+' '+t().kg:'')+' <span class="src">('+t().aprox+')</span></dd>';
   if(it.transporte) h+='<dt>'+t().cadete+'</dt><dd>'+t()[it.transporte]+'</dd>';
