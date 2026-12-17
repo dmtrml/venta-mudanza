@@ -68,7 +68,8 @@
       "transporte": "auto",
       "anio": 2024,
       "nuevo": 545000,
-      "nuevo_fuente": "Minimaq"
+      "nuevo_fuente": "Minimaq",
+      "usdt": 90
     },
     {
       "id": "22",
@@ -93,7 +94,8 @@
       "nuevo_similar": true,
       "medidas": "60×60×30 + 60×55×30",
       "transporte": "auto",
-      "anio": 2026
+      "anio": 2026,
+      "usdt": 33
     },
     {
       "id": "57",
@@ -123,7 +125,8 @@
       "peso": 0.6,
       "transporte": "moto",
       "anio": 2025,
-      "nuevo_fuente": "Carrousel MdP"
+      "nuevo_fuente": "Carrousel MdP",
+      "usdt": 15
     },
     {
       "id": "12",
@@ -174,7 +177,8 @@
       "transporte": "auto",
       "anio": 2024,
       "nuevo": 70000,
-      "nuevo_fuente": "Carestino"
+      "nuevo_fuente": "Carestino",
+      "usdt": 15
     },
     {
       "id": "10",
@@ -226,7 +230,8 @@
       },
       "medidas": "30×25×15",
       "peso": 1,
-      "transporte": "moto"
+      "transporte": "moto",
+      "usdt": 11
     },
     {
       "id": "15",
@@ -303,7 +308,8 @@
       "nuevo_similar": true,
       "medidas": "30×20×10",
       "peso": 1.5,
-      "transporte": "moto"
+      "transporte": "moto",
+      "usdt": 15
     },
     {
       "id": "63",
@@ -326,7 +332,8 @@
       },
       "nuevo": 17000,
       "nuevo_similar": true,
-      "transporte": "moto"
+      "transporte": "moto",
+      "usdt": 5
     },
     {
       "id": "64",
@@ -349,7 +356,8 @@
       },
       "nuevo": 20000,
       "nuevo_similar": true,
-      "transporte": "moto"
+      "transporte": "moto",
+      "usdt": 5
     },
     {
       "id": "07",
@@ -428,7 +436,8 @@
       "anio": 2026,
       "probar": true,
       "nuevo": 455000,
-      "nuevo_fuente": "Provincia Compras"
+      "nuevo_fuente": "Provincia Compras",
+      "usdt": 114
     },
     {
       "id": "11",
@@ -507,7 +516,8 @@
       "anio": 2024,
       "probar": true,
       "nuevo": 33000,
-      "nuevo_fuente": "DDR Computación"
+      "nuevo_fuente": "DDR Computación",
+      "usdt": 6
     },
     {
       "id": "33",
@@ -585,7 +595,8 @@
       "peso": 1,
       "transporte": "moto",
       "anio": 2026,
-      "probar": true
+      "probar": true,
+      "usdt": 14
     },
     {
       "id": "19",
@@ -719,7 +730,8 @@
       "transporte": "auto",
       "anio": 2025,
       "probar": true,
-      "nuevo_fuente": "Gorila Games"
+      "nuevo_fuente": "Gorila Games",
+      "usdt": 114
     },
     {
       "id": "02",
@@ -746,7 +758,8 @@
       "peso": 3.5,
       "transporte": "auto",
       "anio": 2025,
-      "probar": true
+      "probar": true,
+      "usdt": 72
     },
     {
       "id": "16",
@@ -773,7 +786,8 @@
       "peso": 14,
       "transporte": "auto",
       "anio": 2025,
-      "probar": true
+      "probar": true,
+      "usdt": 114
     },
     {
       "id": "24",
@@ -826,7 +840,8 @@
       "transporte": "auto",
       "anio": 2026,
       "nuevo": 47000,
-      "nuevo_similar": true
+      "nuevo_similar": true,
+      "usdt": 11
     },
     {
       "id": "28",

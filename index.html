@@ -165,7 +165,7 @@ var T = {
   es:{
     h1:'Vendo todo <span>por mudanza</span>',
     lead:'Me mudo y vendo lo que no me llevo: cosas de bebé, electrodomésticos, herramientas y más. Todo usado y en buen estado.',
-    facts:['📍 Retiro en Barrio Pueyrredón, Córdoba Capital','💵 Efectivo, transferencia o USDT','🛵 Sin envío, coordino con tu cadete','🏷️ Llevando 3 o más cosas: 10% de descuento en el total'],
+    facts:['📍 Retiro en Barrio Pueyrredón, Córdoba Capital','💵 Precios en USDT · pago en USDT o dólares en efectivo','🛵 Sin envío, coordino con tu cadete','🏷️ Llevando 3 o más cosas: 10% de descuento en el total'],
     all:'Todo', free:'✅ Solo disponibles', wa:'Escribir por WhatsApp', tg:'Escribir por Telegram', more:'Ver', back:'← Volver', share:'Compartir', copied:'Link copiado',
     msg:'Hola, me interesa: ', estado:'Estado', num:'Artículo',
     vendido:'VENDIDO', reservado:'RESERVADO', sold:'Ya se vendió', resNote:'Reservado: podés escribir por si se libera',
@@ -174,13 +174,13 @@ var T = {
     video:'video', nuevo:'Nuevo hoy', off:'vs. nuevo', similar:'modelo similar', anio:'Comprado en', medidas:'Medidas', aprox:'aprox.', cm:'cm', kg:'kg',
     cadete:'Para el cadete', moto:'🛵 Entra en una moto', auto:'🚗 Necesita auto', prueba:'Prueba', probar:'✅ Se puede probar al retirar', links:'Modelo',
     meses:['ene.','feb.','mar.','abr.','may.','jun.','jul.','ago.','sep.','oct.','nov.','dic.'],
-    foot:function(d){return 'Precios en pesos argentinos. Actualizado: '+d+'. Lo vendido queda marcado como VENDIDO.'},
-    fmt:function(n){return '$'+n.toLocaleString('es-AR')}
+    foot:function(d,r){return 'Precios en USDT; el monto en pesos es aproximado (1 USDT ≈ '+r.toLocaleString('es-AR')+' ARS). Actualizado: '+d+'. Lo vendido queda marcado como VENDIDO.'},
+    fmt:function(n){return n.toLocaleString('es-AR')+' ARS'}
   },
   ru:{
     h1:'Распродажа <span>перед переездом</span>',
     lead:'Переезжаю и продаю то, что не забираю: детские вещи, технику, инструменты и другое. Всё б/у в хорошем состоянии.',
-    facts:['📍 Самовывоз: Barrio Pueyrredón, Córdoba Capital','💵 Наличные, перевод или USDT','🛵 Не доставляю, передам вашему курьеру','🏷️ От 3 вещей — скидка 10% на всё'],
+    facts:['📍 Самовывоз: Barrio Pueyrredón, Córdoba Capital','💵 Цены в USDT · оплата в USDT или наличными долларами','🛵 Не доставляю, передам вашему курьеру','🏷️ От 3 вещей — скидка 10% на всё'],
     all:'Все', free:'✅ Только свободные', wa:'Написать в WhatsApp', tg:'Написать в Telegram', more:'Подробнее', back:'← Назад', share:'Поделиться', copied:'Ссылка скопирована',
     msg:'Здравствуйте, интересует: ', estado:'Состояние', num:'Номер',
     vendido:'ПРОДАНО', reservado:'БРОНЬ', sold:'Уже продано', resNote:'Забронировано: можно написать на случай, если освободится',
@@ -189,7 +189,7 @@ var T = {
     video:'видео', nuevo:'Новый сейчас', off:'от нового', similar:'похожая модель', anio:'Куплено в', medidas:'Размеры', aprox:'примерно', cm:'см', kg:'кг',
     cadete:'Курьеру', moto:'🛵 Влезет в мото', auto:'🚗 Нужна машина', prueba:'Проверка', probar:'✅ Можно проверить при встрече', links:'Модель',
     meses:['янв.','фев.','мар.','апр.','мая','июн.','июл.','авг.','сен.','окт.','ноя.','дек.'],
-    foot:function(d){return 'Цены в аргентинских песо. Обновлено: '+d+'. Проданное помечено ПРОДАНО.'},
+    foot:function(d,r){return 'Цены в USDT; сумма в песо примерная (1 USDT ≈ '+r.toLocaleString('ru-RU').replace(/\u00a0/g,' ')+' ARS). Обновлено: '+d+'. Проданное помечено ПРОДАНО.'},
     fmt:function(n){return n.toLocaleString('ru-RU').replace(/ /g,' ')+' ARS'}
   }
 };
@@ -262,11 +262,13 @@ function waBtn(it,short){
   return lang==='ru'?tg+wa:wa+tg;
 }
 function offPct(it){return (it.nuevo&&it.precio&&it.nuevo>it.precio&&it.status!=='vendido')?Math.round((1-it.precio/it.nuevo)*100):0}
-// Цена в USDT по курсу config.usdt (ARS за 1 USDT), округление вверх до целого
-function usdtHtml(it){var r=data.config.usdt;if(!r||!it.precio||it.status==='vendido')return '';return '<span class="usdt" title="1 USDT = '+r+' ARS">≈ '+Math.ceil(it.precio/r)+' USDT</span>'}
+// Главная цена в USDT: поле usdt (фиксированное), иначе precio / config.usdt с округлением вверх.
+// Песо показываем мелко, для ориентира.
+function usdtOf(it){var r=data.config.usdt;return it.usdt||(r&&it.precio?Math.ceil(it.precio/r):0)}
+function arsHtml(it){if(!it.precio||it.status==='vendido')return '';return '<span class="usdt" title="1 USDT ≈ '+data.config.usdt+' ARS">≈ '+t().fmt(it.precio)+'</span>'}
 function priceHtml(it){
-  var p=offPct(it);
-  return '<div class="price '+it.status+'"><span class="amt">'+(it.precio?t().fmt(it.precio):'')+'</span>'+usdtHtml(it)+(it.nota?'<span class="note">'+esc(L(it.nota))+'</span>':'')+
+  var p=offPct(it), u=usdtOf(it);
+  return '<div class="price '+it.status+'"><span class="amt">'+(u?u+' USDT':'')+'</span>'+arsHtml(it)+(it.nota?'<span class="note">'+esc(L(it.nota))+'</span>':'')+
     (p>=10?'<span class="off">−'+p+'% '+t().off+'</span>':'')+'</div>';
 }
 function ym(s){var d=(s||'').split('-');return d.length===2?t().meses[+d[1]-1]+' '+d[0]:''}
@@ -276,7 +278,7 @@ function whenHtml(it){return it.entrega&&it.status!=='vendido'?'<div class="when
 // Доп. строки карточки: цена нового, год покупки, габариты, курьер, проверка
 function extraKv(it){
   var h='';
-  if(it.nuevo&&it.status!=='vendido') h+='<dt>'+t().nuevo+'</dt><dd>'+t().fmt(it.nuevo)+' <span class="src">('+(it.nuevo_similar?t().similar+', ':'')+esc(it.nuevo_fuente||'Mercado Libre')+', '+esc(nuevoFecha())+')</span></dd>';
+  if(it.nuevo&&it.status!=='vendido') h+='<dt>'+t().nuevo+'</dt><dd>≈ '+Math.ceil(it.nuevo/data.config.usdt)+' USDT <span class="src">('+t().fmt(it.nuevo)+', '+(it.nuevo_similar?t().similar+', ':'')+esc(it.nuevo_fuente||'Mercado Libre')+', '+esc(nuevoFecha())+')</span></dd>';
   if(it.anio) h+='<dt>'+t().anio+'</dt><dd>'+it.anio+'</dd>';
   if(it.medidas) h+='<dt>'+t().medidas+'</dt><dd>'+esc(it.medidas)+' '+t().cm+(it.peso?', '+String(it.peso).replace('.',',')+' '+t().kg:'')+' <span class="src">('+t().aprox+')</span></dd>';
   if(it.transporte) h+='<dt>'+t().cadete+'</dt><dd>'+t()[it.transporte]+'</dd>';
@@ -291,7 +293,7 @@ function renderHead(){
   $('h1').innerHTML=t().h1; $('lead').textContent=t().lead;
   $('facts').innerHTML=t().facts.map(function(f){return '<li>'+esc(f)+'</li>'}).join('');
   document.querySelectorAll('.lang button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.lang===lang)});
-  $('foot').textContent=t().foot(fmtDate(data.config.actualizado));
+  $('foot').textContent=t().foot(fmtDate(data.config.actualizado),data.config.usdt);
   $('mclose').textContent=t().back; $('mshare').textContent=t().share;
 }
 // «Только свободные»: прячет бронь и проданное
