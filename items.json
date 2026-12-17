@@ -768,7 +768,6 @@
       "status": "disponible",
       "fotos": 3,
       "visible": true,
-      "entrega": "2027-01",
       "titulo": {
         "es": "Bicicleta plegable Tomaselli rodado 20 + inflador y candado",
         "ru": "Складной велосипед Tomaselli, колёса 20″ + насос и замок"
@@ -778,8 +777,8 @@
         "ru": "Следы использования"
       },
       "desc": {
-        "es": "Bicicleta plegable Tomaselli rodado 20, negra, talle M, con portaequipaje y pie de apoyo. Anda bien. Tiene detalles de uso: algo de óxido en algunas partes, raspones y un puño de goma algo gastado. Incluye inflador y candado. La uso hasta la mudanza: se entrega en enero 2027, se reserva con seña.",
-        "ru": "Складной велосипед Tomaselli, колёса 20″, чёрный, размер M, с багажником и подножкой. Едет хорошо. Есть следы использования: местами ржавчина, царапины, одна резиновая ручка потёрта. В комплекте насос и замок. Пользуюсь до переезда: отдам в январе 2027, бронь с задатком."
+        "es": "Bicicleta plegable Tomaselli rodado 20, negra, talle M, con portaequipaje y pie de apoyo. Anda bien. Tiene detalles de uso: algo de óxido en algunas partes, raspones y un puño de goma algo gastado. Incluye inflador y candado. Disponible ya.",
+        "ru": "Складной велосипед Tomaselli, колёса 20″, чёрный, размер M, с багажником и подножкой. Едет хорошо. Есть следы использования: местами ржавчина, царапины, одна резиновая ручка потёрта. В комплекте насос и замок. Можно забрать уже сейчас."
       },
       "nuevo": 420000,
       "medidas": "80×35×65",
