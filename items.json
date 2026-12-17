@@ -764,7 +764,7 @@
     {
       "id": "16",
       "cat": "deportes",
-      "precio": 190000,
+      "precio": 140000,
       "status": "disponible",
       "fotos": 3,
       "visible": true,
@@ -786,7 +786,7 @@
       "transporte": "auto",
       "anio": 2025,
       "probar": true,
-      "usdt": 114
+      "usdt": 84
     },
     {
       "id": "24",
