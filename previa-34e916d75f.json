@@ -129,8 +129,8 @@
       "ru": "Хорошее, мелкие следы использования"
     },
     "desc": {
-      "es": "Mesa plegable tipo libro Starway Home Deco, con ruedas y freno. Plegada ocupa muy poco lugar, abierta sirve de mesa para 4 personas. Comprada nueva en junio de 2025. Tiene un pequeño detalle en un costado de la tapa.",
-      "ru": "Стол-книжка Starway Home Deco на колёсиках со стопором. В сложенном виде почти не занимает места, в разложенном это стол на 4 человек. Куплен новым в июне 2025 года. Сбоку на столешнице есть небольшое повреждение."
+      "es": "Mesa plegable tipo libro Starway Home Deco, con ruedas y freno. Abierta mide 118 × 80 cm, 74 cm de alto, para 4 personas. Plegada queda de unos 20 cm de ancho y casi no ocupa lugar. Comprada nueva en junio de 2025. Tiene un pequeño detalle en un costado de la tapa.",
+      "ru": "Стол-книжка Starway Home Deco на колёсиках со стопором. В разложенном виде 118 × 80 см, высота 74 см, на 4 человек. В сложенном ширина около 20 см, почти не занимает места. Куплен новым в июне 2025 года. Сбоку на столешнице есть небольшое повреждение."
     },
     "transporte": "auto",
     "anio": 2025,
@@ -141,7 +141,8 @@
     ],
     "rotulo": [
       20
-    ]
+    ],
+    "medidas": "118×80×74"
   },
   {
     "id": "26",
@@ -160,8 +161,8 @@
       "ru": "Хорошее, мелкие следы использования"
     },
     "desc": {
-      "es": "Mueble 2 en 1: cerrado es un armario de dos puertas con estante, abierto es un escritorio cómodo para trabajar. Comprado nuevo en febrero de 2025. Tiene el canto apenas astillado en algunas partes.",
-      "ru": "Мебель 2 в 1: в сложенном виде тумба с двумя дверцами и полкой, в разложенном удобный рабочий стол. Куплен новым в феврале 2025 года. Местами немного отколота кромка."
+      "es": "Mueble 2 en 1: cerrado es un armario de dos puertas con estante, abierto es un escritorio cómodo para trabajar. Cerrado mide 90 × 45 cm, 77 cm de alto. Comprado nuevo en febrero de 2025. Tiene el canto apenas astillado en algunas partes.",
+      "ru": "Мебель 2 в 1: в сложенном виде тумба с двумя дверцами и полкой, в разложенном удобный рабочий стол. В сложенном виде 90 × 45 см, высота 77 см. Куплен новым в феврале 2025 года. Местами немного отколота кромка."
     },
     "transporte": "auto",
     "anio": 2025,
@@ -173,7 +174,8 @@
     ],
     "rotulo": [
       20
-    ]
+    ],
+    "medidas": "90×45×77"
   },
   {
     "id": "38",
