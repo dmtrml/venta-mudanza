@@ -198,6 +198,8 @@ var WA_SVG='<svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><pat
 
 var data=null, lang='ru', cat='all', openedHere=false, onlyFree=false;
 try{onlyFree=localStorage.getItem('free')==='1'}catch(x){}
+// Старые ссылки для аргентинцев (Facebook, WhatsApp) без lang открываем на испанском
+if(/^(fb|fbg|wa)$/.test(new URLSearchParams(location.search).get('ref')||'')) lang='es';
 try{ var s=localStorage.getItem('lang'); if(s==='ru'||s==='es') lang=s; }catch(e){}
 var q=new URLSearchParams(location.search).get('lang'); if(q==='ru'||q==='es') lang=q;
 
