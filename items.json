@@ -49,7 +49,7 @@
       "cat": "electro",
       "precio": 668000,
       "usdt": 400,
-      "status": "disponible",
+      "status": "reservado",
       "fotos": 9,
       "visible": true,
       "titulo": {
@@ -89,7 +89,7 @@
       "cat": "electro",
       "precio": 500000,
       "usdt": 300,
-      "status": "disponible",
+      "status": "reservado",
       "fotos": 6,
       "visible": true,
       "titulo": {
@@ -125,7 +125,7 @@
       "cat": "hogar",
       "precio": 585000,
       "usdt": 350,
-      "status": "disponible",
+      "status": "reservado",
       "fotos": 6,
       "visible": true,
       "titulo": {
@@ -335,7 +335,7 @@
       "cat": "cocina",
       "precio": 117000,
       "usdt": 70,
-      "status": "disponible",
+      "status": "reservado",
       "fotos": 4,
       "visible": true,
       "titulo": {
@@ -368,7 +368,7 @@
       "cat": "cocina",
       "precio": 42000,
       "usdt": 25,
-      "status": "disponible",
+      "status": "reservado",
       "fotos": 2,
       "visible": true,
       "titulo": {
@@ -399,7 +399,7 @@
       "cat": "cocina",
       "precio": 75000,
       "usdt": 45,
-      "status": "disponible",
+      "status": "reservado",
       "fotos": 5,
       "visible": true,
       "titulo": {
@@ -437,7 +437,7 @@
       "id": "03",
       "cat": "electro",
       "precio": 300000,
-      "status": "disponible",
+      "status": "reservado",
       "fotos": 8,
       "visible": true,
       "titulo": {
