@@ -150,7 +150,7 @@
     "precio": 117000,
     "usdt": 70,
     "status": "disponible",
-    "fotos": 4,
+    "fotos": 5,
     "visible": true,
     "titulo": {
       "es": "Mueble escritorio extensible con armario de 2 puertas",
@@ -168,12 +168,14 @@
     "anio": 2025,
     "lista": [
       20,
+      21,
       1,
       3,
       2
     ],
     "rotulo": [
-      20
+      20,
+      21
     ],
     "medidas": "90×45×77"
   },
@@ -203,6 +205,76 @@
     },
     "nuevo": 129999,
     "nuevo_fuente": "HDC Group",
+    "transporte": "auto",
+    "lista": [
+      20,
+      1
+    ],
+    "rotulo": [
+      20
+    ]
+  },
+  {
+    "id": "66",
+    "cat": "hogar",
+    "precio": 21710,
+    "usdt": 13,
+    "status": "disponible",
+    "fotos": 4,
+    "visible": true,
+    "titulo": {
+      "es": "Organizador negro de 5 estantes, con ruedas",
+      "ru": "Этажерка на 5 полок, чёрная, с колёсиками"
+    },
+    "estado": {
+      "es": "Muy buen estado",
+      "ru": "Хорошее"
+    },
+    "desc": {
+      "es": "Organizador plástico negro de 5 estantes tipo canasto, con manijas. Mide 34 cm de largo, 26 cm de ancho y 126 cm de alto. Viene con patas para apoyar en el piso y también con 4 ruedas para atornillar. Sirve para cocina, baño o lavadero.",
+      "ru": "Чёрная пластиковая этажерка на 5 полок с бортиками и ручками. Длина 34 см, ширина 26 см, высота 126 см. Есть ножки, чтобы ставить на пол, и 4 колёсика в комплекте, их можно прикрутить. Подойдёт для кухни, ванной или прачечной."
+    },
+    "medidas": "34×26×126",
+    "nuevo": 40500,
+    "nuevo_similar": true,
+    "nuevo_fuente": "Frávega",
+    "nuevo_fecha": "2026-12",
+    "transporte": "auto",
+    "lista": [
+      20,
+      1,
+      2,
+      3
+    ],
+    "rotulo": [
+      20
+    ]
+  },
+  {
+    "id": "65",
+    "cat": "hogar",
+    "precio": 13360,
+    "usdt": 8,
+    "status": "disponible",
+    "fotos": 2,
+    "visible": true,
+    "titulo": {
+      "es": "Organizador negro de 3 estantes, con ruedas",
+      "ru": "Этажерка на 3 полки, чёрная, с колёсиками"
+    },
+    "estado": {
+      "es": "Muy buen estado",
+      "ru": "Хорошее"
+    },
+    "desc": {
+      "es": "Organizador plástico negro de 3 estantes, con manijas. Mide 34 cm de largo, 24 cm de ancho y 65 cm de alto. Viene con patas para apoyar en el piso y también con 4 ruedas para atornillar. Sirve para cocina, baño o lavadero.",
+      "ru": "Чёрная пластиковая этажерка на 3 полки с ручками. Длина 34 см, ширина 24 см, высота 65 см. Есть ножки, чтобы ставить на пол, и 4 колёсика в комплекте, их можно прикрутить. Подойдёт для кухни, ванной или прачечной."
+    },
+    "medidas": "34×24×65",
+    "nuevo": 25900,
+    "nuevo_similar": true,
+    "nuevo_fuente": "Frávega",
+    "nuevo_fecha": "2026-12",
     "transporte": "auto",
     "lista": [
       20,
