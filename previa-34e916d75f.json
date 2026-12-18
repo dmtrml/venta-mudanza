@@ -1,0 +1,282 @@
+[
+  {
+    "id": "34",
+    "cat": "electro",
+    "precio": 668000,
+    "usdt": 400,
+    "status": "disponible",
+    "fotos": 8,
+    "visible": true,
+    "titulo": {
+      "es": "Heladera Whirlpool No Frost 340 L, acero inoxidable",
+      "ru": "Холодильник Whirlpool No Frost 340 л, нержавейка"
+    },
+    "estado": {
+      "es": "Excelente",
+      "ru": "Отличное"
+    },
+    "desc": {
+      "es": "Heladera Whirlpool WRM39CKDIM No Frost de 340 litros, con freezer arriba, color acero inoxidable. Comprada nueva en enero de 2025, excelente estado. Se entrega a fines de diciembre o principios de enero, a coordinar.",
+      "ru": "Холодильник Whirlpool WRM39CKDIM No Frost на 340 литров, морозилка сверху, цвет нержавеющая сталь. Куплен новым в январе 2025 года, состояние отличное. Отдам в конце декабря или начале января, дату согласуем."
+    },
+    "nuevo": 1050000,
+    "nuevo_fuente": "Easy",
+    "nuevo_fecha": "2026-12",
+    "transporte": "auto",
+    "anio": 2025,
+    "probar": true
+  },
+  {
+    "id": "35",
+    "cat": "electro",
+    "precio": 500000,
+    "usdt": 300,
+    "status": "disponible",
+    "fotos": 4,
+    "visible": true,
+    "titulo": {
+      "es": "Lavarropas BGH inverter 6 kg + tender y jabón de regalo",
+      "ru": "Стиральная машина BGH inverter 6 кг + сушилка и гель в подарок"
+    },
+    "estado": {
+      "es": "Excelente",
+      "ru": "Отличное"
+    },
+    "desc": {
+      "es": "Lavarropas BGH BWFI06W24AR de carga frontal, 6 kg, 1000 rpm, motor inverter, 12 programas. Comprado nuevo en enero de 2025, excelente estado. De regalo: tender plegable para la ropa y jabón líquido concentrado nuevo. Se entrega a fines de diciembre o principios de enero, a coordinar.",
+      "ru": "Стиральная машина BGH BWFI06W24AR с фронтальной загрузкой, 6 кг, 1000 об/мин, инверторный мотор, 12 программ. Куплена новой в январе 2025 года, состояние отличное. В подарок складная сушилка для белья и новый концентрированный гель для стирки. Отдам в конце декабря или начале января, дату согласуем."
+    },
+    "nuevo": 666000,
+    "nuevo_fecha": "2026-12",
+    "transporte": "auto",
+    "anio": 2025,
+    "probar": true
+  },
+  {
+    "id": "37",
+    "cat": "hogar",
+    "precio": 585000,
+    "usdt": 350,
+    "status": "disponible",
+    "fotos": 6,
+    "visible": true,
+    "titulo": {
+      "es": "Cama Queen 160 × 200: colchón + sommier + ropa de cama de regalo",
+      "ru": "Кровать 160 × 200: матрас + основание + постельное в подарок"
+    },
+    "estado": {
+      "es": "Excelente",
+      "ru": "Отличное"
+    },
+    "desc": {
+      "es": "Conjunto Deseo Coral Premium Queen 160 × 200: colchón de firmeza media, no se hunde, y base de sommier en dos partes, fácil de trasladar. Excelente estado. De regalo: 2 almohadas grandes y 2 angostas con fundas de algodón; juego gris IKEA (2 fundas de almohada, funda de acolchado y 2 sábanas ajustables); ropa de cama estampada; manta fina; frazada abrigada tamaño Queen, color crema; protector de colchón Queen impermeable. Se entrega a fines de diciembre o principios de enero, a coordinar.",
+      "ru": "Комплект Deseo Coral Premium Queen 160 × 200: матрас умеренной жёсткости, не проваливается, и основание из двух частей, его удобно перевозить. Состояние отличное. В подарок: 2 большие и 2 узкие подушки с хлопковыми наволочками; серый комплект IKEA (2 наволочки, пододеяльник и 2 простыни на резинке); бельё с рисунком; тонкий плед; тёплый плед размера Queen, молочный; непромокаемый наматрасник Queen. Отдам в конце декабря или начале января, дату согласуем."
+    },
+    "medidas": "160×200",
+    "nuevo": 897750,
+    "nuevo_fuente": "Córdoba Sommiers",
+    "transporte": "auto",
+    "lista": [
+      1,
+      7,
+      5,
+      2,
+      3,
+      4
+    ],
+    "rotulo": [
+      7
+    ]
+  },
+  {
+    "id": "25",
+    "cat": "hogar",
+    "precio": 134000,
+    "usdt": 80,
+    "status": "disponible",
+    "fotos": 2,
+    "visible": true,
+    "titulo": {
+      "es": "Mesa plegable tipo libro con ruedas y freno",
+      "ru": "Стол-книжка складной, на колёсиках со стопором"
+    },
+    "estado": {
+      "es": "Muy buen estado, con detalles mínimos",
+      "ru": "Хорошее, мелкие следы использования"
+    },
+    "desc": {
+      "es": "Mesa plegable tipo libro Starway Home Deco, con ruedas y freno. Plegada ocupa muy poco lugar, abierta sirve de mesa para 4 personas. Comprada nueva en junio de 2025. Tiene un pequeño detalle en un costado de la tapa.",
+      "ru": "Стол-книжка Starway Home Deco на колёсиках со стопором. В сложенном виде почти не занимает места, в разложенном это стол на 4 человек. Куплен новым в июне 2025 года. Сбоку на столешнице есть небольшое повреждение."
+    },
+    "transporte": "auto",
+    "anio": 2025
+  },
+  {
+    "id": "26",
+    "cat": "hogar",
+    "precio": 117000,
+    "usdt": 70,
+    "status": "disponible",
+    "fotos": 3,
+    "visible": true,
+    "titulo": {
+      "es": "Mueble escritorio extensible con armario de 2 puertas",
+      "ru": "Раздвижной стол-тумба со шкафом на 2 дверцы"
+    },
+    "estado": {
+      "es": "Muy buen estado, con detalles mínimos",
+      "ru": "Хорошее, мелкие следы использования"
+    },
+    "desc": {
+      "es": "Mueble 2 en 1: cerrado es un armario de dos puertas con estante, abierto es un escritorio cómodo para trabajar. Comprado nuevo en febrero de 2025. Tiene el canto apenas astillado en algunas partes.",
+      "ru": "Мебель 2 в 1: в сложенном виде тумба с двумя дверцами и полкой, в разложенном удобный рабочий стол. Куплен новым в феврале 2025 года. Местами немного отколота кромка."
+    },
+    "transporte": "auto",
+    "anio": 2025
+  },
+  {
+    "id": "38",
+    "cat": "hogar",
+    "precio": 75000,
+    "usdt": 45,
+    "status": "disponible",
+    "fotos": 1,
+    "visible": true,
+    "titulo": {
+      "es": "4 sillas Garden Life con almohadones de regalo",
+      "ru": "4 стула Garden Life + мягкие подушки в подарок"
+    },
+    "estado": {
+      "es": "Muy buen estado",
+      "ru": "Хорошее"
+    },
+    "desc": {
+      "es": "Cuatro sillas plásticas blancas Garden Life Allegra Master con apoyabrazos, para cocina, balcón o patio. Son apilables. A una le falta una «orejita» de plástico en el respaldo: vino así, es solo estético. De regalo, almohadones.",
+      "ru": "Четыре белых пластиковых стула Garden Life Allegra Master с подлокотниками, для кухни, балкона или двора. Складываются стопкой. У одного нет пластикового «ушка» на спинке: таким он пришёл в комплекте, это только внешний вид. В подарок мягкие подушки."
+    },
+    "nota": {
+      "es": "Precio por las 4",
+      "ru": "Цена за все 4"
+    },
+    "nuevo": 129999,
+    "nuevo_fuente": "HDC Group",
+    "transporte": "auto"
+  },
+  {
+    "id": "27",
+    "cat": "cocina",
+    "precio": 117000,
+    "usdt": 70,
+    "status": "disponible",
+    "fotos": 3,
+    "visible": true,
+    "titulo": {
+      "es": "Microondas Vitta 23 L digital + tapa antisalpicaduras",
+      "ru": "Микроволновка Vitta 23 л + крышка от брызг в подарок"
+    },
+    "estado": {
+      "es": "Excelente",
+      "ru": "Отличное"
+    },
+    "desc": {
+      "es": "Microondas Vitta VIT-MW2XLX001 de 23 litros, blanco, con panel digital. Comprado nuevo en enero de 2025, excelente estado. De regalo, tapa antisalpicaduras.",
+      "ru": "Микроволновка Vitta VIT-MW2XLX001 на 23 литра, белая, с цифровой панелью. Куплена новой в январе 2025 года, состояние отличное. В подарок крышка от брызг."
+    },
+    "nuevo": 170000,
+    "nuevo_fecha": "2026-12",
+    "transporte": "auto",
+    "anio": 2025,
+    "probar": true
+  },
+  {
+    "id": "29",
+    "cat": "cocina",
+    "precio": 42000,
+    "usdt": 25,
+    "status": "disponible",
+    "fotos": 1,
+    "visible": true,
+    "titulo": {
+      "es": "Pava eléctrica Unnic 1,7 L táctil con control de temperatura",
+      "ru": "Электрочайник Unnic 1,7 л, сенсорный, с выбором температуры"
+    },
+    "estado": {
+      "es": "Muy buen estado",
+      "ru": "Хорошее"
+    },
+    "desc": {
+      "es": "Pava eléctrica Unnic de 1,7 litros con panel táctil, pantalla y control de temperatura, ideal para el mate. Comprada nueva en enero de 2026.",
+      "ru": "Электрочайник Unnic на 1,7 литра с сенсорным управлением, дисплеем и выбором температуры. Куплен новым в январе 2026 года."
+    },
+    "transporte": "moto",
+    "anio": 2026,
+    "probar": true
+  },
+  {
+    "id": "32",
+    "cat": "cocina",
+    "precio": 66800,
+    "usdt": 40,
+    "status": "disponible",
+    "fotos": 1,
+    "visible": true,
+    "titulo": {
+      "es": "Ollas y sartén + utensilios IKEA de regalo",
+      "ru": "Кастрюли и сковорода + набор IKEA в подарок"
+    },
+    "estado": {
+      "es": "Buen estado",
+      "ru": "Хорошее"
+    },
+    "desc": {
+      "es": "Todo junto: 3 ollas con tapa de vidrio (Hudson, Bellagio y otra grande), jarro Hudson con tapa y una sartén. De regalo, juego de utensilios grises IKEA: espátula, cucharón y otros.",
+      "ru": "Всё вместе: 3 кастрюли со стеклянными крышками (Hudson, Bellagio и ещё одна большая), ковш Hudson с крышкой и сковорода. В подарок серый набор IKEA: лопатка, половник и другое."
+    },
+    "nota": {
+      "es": "Precio por todo",
+      "ru": "Цена за всё"
+    },
+    "transporte": "auto"
+  },
+  {
+    "id": "03",
+    "cat": "electro",
+    "precio": 190000,
+    "status": "disponible",
+    "fotos": 8,
+    "visible": true,
+    "titulo": {
+      "es": "Lavavajillas Philco + vajilla y cubiertos IKEA de regalo",
+      "ru": "Посудомойка Philco + посуда и приборы IKEA в подарок"
+    },
+    "estado": {
+      "es": "Excelente",
+      "ru": "Отличное"
+    },
+    "desc": {
+      "es": "Lavavajillas compacto negro Philco PHLJ05N de 5 cubiertos, 6 programas, 220 V. Medidas según ficha: 55 × 34,5 × 50 cm. Comprado en abril de 2026, estado excelente. De regalo: platos, bols y 4 tazas; cubiertos IKEA (tenedores, cucharas y cuchillos); 3 cuchillos de cocina IKEA; palo de amasar, batidor, colador, tijera y pisapapas; pastillas para lavavajillas. Lo de IKEA es de buena calidad y en Argentina no se vende.",
+      "ru": "Чёрная компактная посудомойка Philco PHLJ05N на 5 комплектов, 6 программ, 220 В. Габариты по карточке: 55 × 34,5 × 50 см. Куплена в апреле 2026 года, состояние отличное. В подарок: тарелки, миски и 4 кружки; столовые приборы IKEA (вилки, ложки, ножи); 3 кухонных ножа IKEA; скалка, венчик, сито, ножницы и толкушка; таблетки для посудомойки. Всё икеевское хорошего качества, в Аргентине IKEA не продаётся."
+    },
+    "medidas": "55×35×50",
+    "peso": 17,
+    "transporte": "auto",
+    "anio": 2026,
+    "probar": true,
+    "nuevo": 455000,
+    "nuevo_fuente": "Provincia Compras",
+    "usdt": 114,
+    "lista": [
+      1,
+      8,
+      6,
+      7,
+      4,
+      5,
+      2,
+      3
+    ],
+    "rotulo": [
+      8
+    ]
+  }
+]
