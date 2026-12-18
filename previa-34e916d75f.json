@@ -220,7 +220,7 @@
     "precio": 21710,
     "usdt": 13,
     "status": "disponible",
-    "fotos": 4,
+    "fotos": 5,
     "visible": true,
     "titulo": {
       "es": "Organizador negro de 5 estantes, con ruedas",
@@ -244,10 +244,12 @@
       20,
       1,
       2,
-      3
+      3,
+      21
     ],
     "rotulo": [
-      20
+      20,
+      21
     ]
   },
   {
@@ -256,7 +258,7 @@
     "precio": 13360,
     "usdt": 8,
     "status": "disponible",
-    "fotos": 2,
+    "fotos": 3,
     "visible": true,
     "titulo": {
       "es": "Organizador negro de 3 estantes, con ruedas",
@@ -278,10 +280,12 @@
     "transporte": "auto",
     "lista": [
       20,
-      1
+      1,
+      21
     ],
     "rotulo": [
-      20
+      20,
+      21
     ]
   },
   {
