@@ -342,8 +342,8 @@
       "ru": "Хорошее"
     },
     "desc": {
-      "es": "Todo junto: 3 ollas con tapa de vidrio (Hudson, Bellagio y otra grande), jarro Hudson con tapa y una sartén. De regalo, set gris IKEA de 5 utensilios: espátula, cucharón, cuchara, cuchara para pasta y pinza.",
-      "ru": "Всё вместе: 3 кастрюли со стеклянными крышками (Hudson, Bellagio и ещё одна большая), ковш Hudson с крышкой и сковорода. В подарок серый набор IKEA из 5 предметов: лопатка, половник, ложка, ложка для пасты и щипцы."
+      "es": "Todo junto, 5 piezas. Medidas de diámetro:\n\n• Olla grande con tapa de vidrio: 26 cm\n• Olla gris Hudson con tapa de vidrio: 24 cm\n• Olla Bellagio con tapa de vidrio: 20 cm\n• Jarro Hudson con tapa de vidrio: 18 cm\n• Sartén: 24 cm\n\nDe regalo, set gris IKEA de 5 utensilios: espátula, cucharón, cuchara, cuchara para pasta y pinza.",
+      "ru": "Всё вместе, 5 предметов. Размеры — диаметр:\n\n• Большая кастрюля со стеклянной крышкой: 26 см\n• Серая кастрюля Hudson со стеклянной крышкой: 24 см\n• Кастрюля Bellagio со стеклянной крышкой: 20 см\n• Ковш Hudson со стеклянной крышкой: 18 см\n• Сковорода: 24 см\n\nВ подарок серый набор IKEA из 5 предметов: лопатка, половник, ложка, ложка для пасты и щипцы."
     },
     "nota": {
       "es": "Precio por todo",
@@ -351,13 +351,13 @@
     },
     "transporte": "auto",
     "lista": [
-      20,
+      22,
       21,
       1
     ],
     "rotulo": [
-      20,
-      21
+      21,
+      22
     ]
   },
   {
