@@ -264,6 +264,41 @@
     }
   },
   {
+    "id": "67",
+    "cat": "hogar",
+    "precio": 11690,
+    "usdt": 7,
+    "status": "disponible",
+    "fotos": 3,
+    "visible": true,
+    "titulo": {
+      "es": "Mesita plegable para cama, desayuno y notebook",
+      "ru": "Столик для кровати складной, для завтрака и ноутбука"
+    },
+    "estado": {
+      "es": "Buen estado",
+      "ru": "Хорошее"
+    },
+    "desc": {
+      "es": "Mesita bandeja para usar en la cama, el sillón o el piso: para desayunar, trabajar con la notebook o leer. Mide 60 cm de largo, 40 cm de ancho y 25 cm de alto. Tiene ranura para apoyar la tablet o el celular, portavasos y patas plegables. Color blanco símil madera. Buen estado, con un pequeño desgaste en el borde de un costado.",
+      "ru": "Столик-поднос для кровати, дивана или пола: позавтракать, поработать за ноутбуком или почитать. Длина 60 см, ширина 40 см, высота 25 см. Есть прорезь-подставка для планшета или телефона, подстаканник, ножки складываются. Цвет белый под дерево. Состояние хорошее, сбоку на кромке есть небольшая потёртость."
+    },
+    "medidas": "60×40×25",
+    "nuevo": 21999,
+    "nuevo_similar": true,
+    "nuevo_fuente": "Mercado Libre",
+    "nuevo_fecha": "2026-12",
+    "transporte": "moto",
+    "lista": [
+      20,
+      1,
+      2
+    ],
+    "rotulo": [
+      20
+    ]
+  },
+  {
     "id": "27",
     "cat": "cocina",
     "precio": 117000,
