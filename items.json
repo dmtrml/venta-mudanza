@@ -2,7 +2,7 @@
   "config": {
     "whatsapp": "5491132471322",
     "telegram": "imdmtrv",
-    "actualizado": "2026-12-17",
+    "actualizado": "2026-12-18",
     "nuevo_fecha": "2026-11",
     "usdt": 1670
   },
@@ -158,19 +158,19 @@
       "cat": "bebe",
       "precio": 25000,
       "status": "disponible",
-      "fotos": 11,
+      "fotos": 5,
       "visible": true,
       "titulo": {
-        "es": "Bañera plegable Carestino + pizarra mágica y ropa de bebé de regalo",
-        "ru": "Складная ванночка Carestino + магнитная доска и лот одежды в подарок"
+        "es": "Bañera plegable Carestino + pizarra mágica de regalo",
+        "ru": "Складная ванночка Carestino + магнитная доска в подарок"
       },
       "estado": {
         "es": "Con detalles de uso",
         "ru": "Следы использования"
       },
       "desc": {
-        "es": "Bañera plegable Carestino, versión anterior, similar a la actual Bañera Plegable con Soporte Aguamarina. Tiene señales de uso que no afectan su funcionamiento. De regalo: pizarra mágica magnética (ranita) y lote de ropa de bebé talle 74 / 9 meses: 3 enteritos + zapatitos (ver fotos).",
-        "ru": "Складная детская ванночка Carestino предыдущей модели, похожа на нынешнюю Bañera Plegable con Soporte Aguamarina. Есть следы использования, на функциональность не влияют. В подарок магнитная доска для рисования «Лягушка» и лот детской одежды, размер 74 / 9 мес.: 3 комбинезона + пинетки (см. фото)."
+        "es": "Bañera plegable Carestino, versión anterior, similar a la actual Bañera Plegable con Soporte Aguamarina. Tiene señales de uso que no afectan su funcionamiento. De regalo: pizarra mágica magnética (ranita).",
+        "ru": "Складная детская ванночка Carestino предыдущей модели, похожа на нынешнюю Bañera Plegable con Soporte Aguamarina. Есть следы использования, на функциональность не влияют. В подарок магнитная доска для рисования «Лягушка»."
       },
       "medidas": "80×50×15",
       "peso": 3,
@@ -211,7 +211,7 @@
       "precio": 18000,
       "status": "disponible",
       "fotos": 6,
-      "visible": true,
+      "visible": false,
       "titulo": {
         "es": "Lote ropa de bebé talle 74 / 9 meses: 3 enteritos + zapatitos",
         "ru": "Лот детской одежды, размер 74 / 9 мес.: 3 комбинезона + пинетки"
