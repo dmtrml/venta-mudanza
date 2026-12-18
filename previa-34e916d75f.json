@@ -16,8 +16,8 @@
       "ru": "Отличное"
     },
     "desc": {
-      "es": "Heladera Whirlpool WRM39CKDIM No Frost de 340 litros, con freezer arriba, color acero inoxidable. Comprada nueva en enero de 2025, excelente estado. Se entrega a fines de diciembre o principios de enero, a coordinar.",
-      "ru": "Холодильник Whirlpool WRM39CKDIM No Frost на 340 литров, морозилка сверху, цвет нержавеющая сталь. Куплен новым в январе 2025 года, состояние отличное. Отдам в конце декабря или начале января, дату согласуем."
+      "es": "Heladera Whirlpool WRM39CKDIM No Frost de 340 litros, con freezer arriba, color acero inoxidable. Mide 169,5 cm de alto, 62 cm de ancho y 71 cm de profundidad. Comprada nueva en enero de 2025, excelente estado. Se entrega a fines de diciembre o principios de enero, a coordinar.",
+      "ru": "Холодильник Whirlpool WRM39CKDIM No Frost на 340 литров, морозилка сверху, цвет нержавеющая сталь. Высота 169,5 см, ширина 62 см, глубина 71 см. Куплен новым в январе 2025 года, состояние отличное. Отдам в конце декабря или начале января, дату согласуем."
     },
     "nuevo": 1050000,
     "nuevo_fuente": "Easy",
@@ -26,7 +26,7 @@
     "anio": 2025,
     "probar": true,
     "lista": [
-      20,
+      21,
       1,
       2,
       3,
@@ -37,8 +37,10 @@
       8
     ],
     "rotulo": [
-      20
-    ]
+      21
+    ],
+    "medidas": "62×71×169,5",
+    "peso": 58
   },
   {
     "id": "35",
