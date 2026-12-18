@@ -575,7 +575,7 @@
       "id": "08",
       "cat": "cocina",
       "precio": 22000,
-      "status": "reservado",
+      "status": "vendido",
       "fotos": 1,
       "visible": true,
       "titulo": {
