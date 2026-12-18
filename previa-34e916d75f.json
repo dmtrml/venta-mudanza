@@ -45,32 +45,34 @@
     "precio": 500000,
     "usdt": 300,
     "status": "disponible",
-    "fotos": 5,
+    "fotos": 6,
     "visible": true,
     "titulo": {
-      "es": "Lavarropas BGH inverter 6 kg + tender y jabón de regalo",
-      "ru": "Стиральная машина BGH inverter 6 кг + сушилка и гель в подарок"
+      "es": "Lavarropas BGH inverter 6 kg + tender, mopa y jabón de regalo",
+      "ru": "Стиральная машина BGH inverter 6 кг + сушилка, швабра и гель в подарок"
     },
     "estado": {
       "es": "Excelente",
       "ru": "Отличное"
     },
     "desc": {
-      "es": "Lavarropas BGH BWFI06W24AR de carga frontal, 6 kg, 1000 rpm, motor inverter, 12 programas. Comprado nuevo en enero de 2025, excelente estado. De regalo: tender plegable para la ropa y jabón líquido concentrado nuevo. Se entrega a fines de diciembre o principios de enero, a coordinar.",
-      "ru": "Стиральная машина BGH BWFI06W24AR с фронтальной загрузкой, 6 кг, 1000 об/мин, инверторный мотор, 12 программ. Куплена новой в январе 2025 года, состояние отличное. В подарок складная сушилка для белья и новый концентрированный гель для стирки. Отдам в конце декабря или начале января, дату согласуем."
+      "es": "Lavarropas BGH BWFI06W24AR de carga frontal, 6 kg, 1000 rpm, motor inverter, 12 programas. Comprado nuevo en enero de 2025, excelente estado. De regalo: tender plegable para la ropa, mopa con balde escurridor y jabón líquido concentrado nuevo. Se entrega a fines de diciembre o principios de enero, a coordinar.",
+      "ru": "Стиральная машина BGH BWFI06W24AR с фронтальной загрузкой, 6 кг, 1000 об/мин, инверторный мотор, 12 программ. Куплена новой в январе 2025 года, состояние отличное. В подарок складная сушилка для белья, швабра с ведром и отжимом и новый концентрированный гель для стирки. Отдам в конце декабря или начале января, дату согласуем."
     },
     "transporte": "auto",
     "anio": 2025,
     "probar": true,
     "lista": [
-      20,
+      21,
       1,
       2,
       3,
-      4
+      4,
+      22
     ],
     "rotulo": [
-      20
+      21,
+      22
     ]
   },
   {
