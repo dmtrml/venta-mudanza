@@ -102,7 +102,7 @@
       "cat": "bebe",
       "precio": 25000,
       "status": "disponible",
-      "fotos": 3,
+      "fotos": 4,
       "visible": true,
       "titulo": {
         "es": "3 mamaderas Dr. Brown's Options+ 270 ml, nuevas",
@@ -117,8 +117,8 @@
         "ru": "Цена за все три"
       },
       "desc": {
-        "es": "Tres mamaderas Dr. Brown's Natural Flow Options+ de 270 ml, boca ancha, nuevas y sin uso, en su caja original. Sistema de ventilación anti-cólicos, se pueden usar con o sin él. Las tres con tetina nivel 1 (0m+). Incluye una tetina de repuesto nivel 1, una nivel 2 (3m+) y un cepillo para limpiar el sistema de ventilación. Sin BPA.",
-        "ru": "Три новые бутылочки Dr. Brown's Natural Flow Options+ по 270 мл с широким горлом, в оригинальной коробке, не использовались. Антиколиковая система вентиляции, можно пользоваться и без неё. На всех трёх соски уровня 1 (0+ мес.). В комплекте запасные соски уровня 1 и уровня 2 (3+ мес.) по одной и ёршик для чистки трубок. Без BPA."
+        "es": "Mamaderas para bebés desde recién nacidos. El sistema de ventilación verde evita que el bebé trague aire: según el fabricante, reduce los cólicos, los gases y el reflujo. También se pueden usar sin él.\n\nEl set incluye:\n• 3 mamaderas Dr. Brown's Natural Flow Options+ de 270 ml, boca ancha, nuevas y sin uso, con tetina nivel 1 (0m+)\n• 1 tetina de repuesto nivel 1 (0m+) y 1 nivel 2 (3m+)\n• Cepillo para limpiar el sistema de ventilación\n• Caja original\n\nSin BPA. En la caja se ven 5 mamaderas, pero se venden solo las 3 grandes de 270 ml.",
+        "ru": "Бутылочки для малышей с рождения. Зелёный клапан не даёт малышу заглатывать воздух: по данным производителя, меньше колик, газов и срыгиваний. Можно пользоваться и без него.\n\nВ комплекте:\n• 3 бутылочки Dr. Brown's Natural Flow Options+ по 270 мл с широким горлом, новые, с сосками уровня 1 (0+ мес.)\n• запасные соски: уровень 1 (0+ мес.) и уровень 2 (3+ мес.), по одной\n• ёршик для чистки клапана\n• оригинальная коробка\n\nБез BPA. На коробке нарисовано 5 бутылочек, но продаются только 3 большие по 270 мл."
       },
       "nuevo": 62000,
       "medidas": "25×20×12",
@@ -126,7 +126,16 @@
       "transporte": "moto",
       "anio": 2025,
       "nuevo_fuente": "Carrousel MdP",
-      "usdt": 15
+      "usdt": 15,
+      "lista": [
+        20,
+        1,
+        2,
+        3
+      ],
+      "rotulo": [
+        20
+      ]
     },
     {
       "id": "12",
