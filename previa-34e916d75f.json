@@ -370,19 +370,19 @@
     "precio": 66800,
     "usdt": 40,
     "status": "disponible",
-    "fotos": 3,
+    "fotos": 4,
     "visible": true,
     "titulo": {
-      "es": "Ollas y sartén + utensilios IKEA de regalo",
-      "ru": "Кастрюли и сковорода + набор IKEA в подарок"
+      "es": "Ollas y sartén + utensilios IKEA y balanza de regalo",
+      "ru": "Кастрюли и сковорода + набор IKEA и весы в подарок"
     },
     "estado": {
       "es": "Buen estado",
       "ru": "Хорошее"
     },
     "desc": {
-      "es": "Todo junto, 5 piezas. Medidas de diámetro:\n\n• Olla grande con tapa de vidrio: 26 cm\n• Olla gris Hudson con tapa de vidrio: 24 cm\n• Olla Bellagio con tapa de vidrio: 20 cm\n• Jarro Hudson con tapa de vidrio: 18 cm\n• Sartén: 24 cm\n\nDe regalo, set gris IKEA de 5 utensilios: espátula, cucharón, cuchara, cuchara para pasta y pinza.",
-      "ru": "Всё вместе, 5 предметов. Размеры — диаметр:\n\n• Большая кастрюля со стеклянной крышкой: 26 см\n• Серая кастрюля Hudson со стеклянной крышкой: 24 см\n• Кастрюля Bellagio со стеклянной крышкой: 20 см\n• Ковш Hudson со стеклянной крышкой: 18 см\n• Сковорода: 24 см\n\nВ подарок серый набор IKEA из 5 предметов: лопатка, половник, ложка, ложка для пасты и щипцы."
+      "es": "Todo junto, 5 piezas. Medidas de diámetro:\n\n• Olla grande con tapa de vidrio: 26 cm\n• Olla gris Hudson con tapa de vidrio: 24 cm\n• Olla Bellagio con tapa de vidrio: 20 cm\n• Jarro Hudson con tapa de vidrio: 18 cm\n• Sartén: 24 cm\n\nDe regalo:\n• Set gris IKEA de 5 utensilios: espátula, cucharón, cuchara, cuchara para pasta y pinza\n• Balanza digital de cocina SF-400: hasta 10 kg, precisión 1 g",
+      "ru": "Всё вместе, 5 предметов. Размеры — диаметр:\n\n• Большая кастрюля со стеклянной крышкой: 26 см\n• Серая кастрюля Hudson со стеклянной крышкой: 24 см\n• Кастрюля Bellagio со стеклянной крышкой: 20 см\n• Ковш Hudson со стеклянной крышкой: 18 см\n• Сковорода: 24 см\n\nВ подарок:\n• Серый набор IKEA из 5 предметов: лопатка, половник, ложка, ложка для пасты и щипцы\n• Электронные кухонные весы SF-400: до 10 кг, точность 1 г"
     },
     "nota": {
       "es": "Precio por todo",
@@ -390,13 +390,15 @@
     },
     "transporte": "auto",
     "lista": [
-      22,
+      24,
       21,
+      23,
       1
     ],
     "rotulo": [
       21,
-      22
+      23,
+      24
     ]
   },
   {
