@@ -5,7 +5,7 @@
     "precio": 668000,
     "usdt": 400,
     "status": "disponible",
-    "fotos": 8,
+    "fotos": 9,
     "visible": true,
     "titulo": {
       "es": "Heladera Whirlpool No Frost 340 L, acero inoxidable",
@@ -24,7 +24,21 @@
     "nuevo_fecha": "2026-12",
     "transporte": "auto",
     "anio": 2025,
-    "probar": true
+    "probar": true,
+    "lista": [
+      20,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "rotulo": [
+      20
+    ]
   },
   {
     "id": "35",
@@ -32,7 +46,7 @@
     "precio": 500000,
     "usdt": 300,
     "status": "disponible",
-    "fotos": 4,
+    "fotos": 5,
     "visible": true,
     "titulo": {
       "es": "Lavarropas BGH inverter 6 kg + tender y jabón de regalo",
@@ -50,7 +64,17 @@
     "nuevo_fecha": "2026-12",
     "transporte": "auto",
     "anio": 2025,
-    "probar": true
+    "probar": true,
+    "lista": [
+      20,
+      1,
+      2,
+      3,
+      4
+    ],
+    "rotulo": [
+      20
+    ]
   },
   {
     "id": "37",
@@ -77,8 +101,8 @@
     "nuevo_fuente": "Córdoba Sommiers",
     "transporte": "auto",
     "lista": [
-      1,
       7,
+      1,
       5,
       2,
       3,
@@ -94,7 +118,7 @@
     "precio": 134000,
     "usdt": 80,
     "status": "disponible",
-    "fotos": 2,
+    "fotos": 3,
     "visible": true,
     "titulo": {
       "es": "Mesa plegable tipo libro con ruedas y freno",
@@ -109,7 +133,15 @@
       "ru": "Стол-книжка Starway Home Deco на колёсиках со стопором. В сложенном виде почти не занимает места, в разложенном это стол на 4 человек. Куплен новым в июне 2025 года. Сбоку на столешнице есть небольшое повреждение."
     },
     "transporte": "auto",
-    "anio": 2025
+    "anio": 2025,
+    "lista": [
+      20,
+      2,
+      1
+    ],
+    "rotulo": [
+      20
+    ]
   },
   {
     "id": "26",
@@ -117,7 +149,7 @@
     "precio": 117000,
     "usdt": 70,
     "status": "disponible",
-    "fotos": 3,
+    "fotos": 4,
     "visible": true,
     "titulo": {
       "es": "Mueble escritorio extensible con armario de 2 puertas",
@@ -132,7 +164,16 @@
       "ru": "Мебель 2 в 1: в сложенном виде тумба с двумя дверцами и полкой, в разложенном удобный рабочий стол. Куплен новым в феврале 2025 года. Местами немного отколота кромка."
     },
     "transporte": "auto",
-    "anio": 2025
+    "anio": 2025,
+    "lista": [
+      20,
+      1,
+      3,
+      2
+    ],
+    "rotulo": [
+      20
+    ]
   },
   {
     "id": "38",
@@ -140,7 +181,7 @@
     "precio": 75000,
     "usdt": 45,
     "status": "disponible",
-    "fotos": 1,
+    "fotos": 2,
     "visible": true,
     "titulo": {
       "es": "4 sillas Garden Life con almohadones de regalo",
@@ -160,7 +201,14 @@
     },
     "nuevo": 129999,
     "nuevo_fuente": "HDC Group",
-    "transporte": "auto"
+    "transporte": "auto",
+    "lista": [
+      20,
+      1
+    ],
+    "rotulo": [
+      20
+    ]
   },
   {
     "id": "27",
@@ -168,7 +216,7 @@
     "precio": 117000,
     "usdt": 70,
     "status": "disponible",
-    "fotos": 3,
+    "fotos": 4,
     "visible": true,
     "titulo": {
       "es": "Microondas Vitta 23 L digital + tapa antisalpicaduras",
@@ -186,7 +234,16 @@
     "nuevo_fecha": "2026-12",
     "transporte": "auto",
     "anio": 2025,
-    "probar": true
+    "probar": true,
+    "lista": [
+      20,
+      1,
+      2,
+      3
+    ],
+    "rotulo": [
+      20
+    ]
   },
   {
     "id": "29",
@@ -194,7 +251,7 @@
     "precio": 42000,
     "usdt": 25,
     "status": "disponible",
-    "fotos": 1,
+    "fotos": 2,
     "visible": true,
     "titulo": {
       "es": "Pava eléctrica Unnic 1,7 L táctil con control de temperatura",
@@ -210,7 +267,14 @@
     },
     "transporte": "moto",
     "anio": 2026,
-    "probar": true
+    "probar": true,
+    "lista": [
+      20,
+      1
+    ],
+    "rotulo": [
+      20
+    ]
   },
   {
     "id": "32",
@@ -218,7 +282,7 @@
     "precio": 66800,
     "usdt": 40,
     "status": "disponible",
-    "fotos": 1,
+    "fotos": 3,
     "visible": true,
     "titulo": {
       "es": "Ollas y sartén + utensilios IKEA de regalo",
@@ -229,21 +293,30 @@
       "ru": "Хорошее"
     },
     "desc": {
-      "es": "Todo junto: 3 ollas con tapa de vidrio (Hudson, Bellagio y otra grande), jarro Hudson con tapa y una sartén. De regalo, juego de utensilios grises IKEA: espátula, cucharón y otros.",
-      "ru": "Всё вместе: 3 кастрюли со стеклянными крышками (Hudson, Bellagio и ещё одна большая), ковш Hudson с крышкой и сковорода. В подарок серый набор IKEA: лопатка, половник и другое."
+      "es": "Todo junto: 3 ollas con tapa de vidrio (Hudson, Bellagio y otra grande), jarro Hudson con tapa y una sartén. De regalo, set gris IKEA de 5 utensilios: espátula, cucharón, cuchara, cuchara para pasta y pinza.",
+      "ru": "Всё вместе: 3 кастрюли со стеклянными крышками (Hudson, Bellagio и ещё одна большая), ковш Hudson с крышкой и сковорода. В подарок серый набор IKEA из 5 предметов: лопатка, половник, ложка, ложка для пасты и щипцы."
     },
     "nota": {
       "es": "Precio por todo",
       "ru": "Цена за всё"
     },
-    "transporte": "auto"
+    "transporte": "auto",
+    "lista": [
+      20,
+      21,
+      1
+    ],
+    "rotulo": [
+      20,
+      21
+    ]
   },
   {
     "id": "03",
     "cat": "electro",
     "precio": 190000,
     "status": "disponible",
-    "fotos": 8,
+    "fotos": 9,
     "visible": true,
     "titulo": {
       "es": "Lavavajillas Philco + vajilla y cubiertos IKEA de regalo",
@@ -254,8 +327,8 @@
       "ru": "Отличное"
     },
     "desc": {
-      "es": "Lavavajillas compacto negro Philco PHLJ05N de 5 cubiertos, 6 programas, 220 V. Medidas según ficha: 55 × 34,5 × 50 cm. Comprado en abril de 2026, estado excelente. De regalo: platos, bols y 4 tazas; cubiertos IKEA (tenedores, cucharas y cuchillos); 3 cuchillos de cocina IKEA; palo de amasar, batidor, colador, tijera y pisapapas; pastillas para lavavajillas. Lo de IKEA es de buena calidad y en Argentina no se vende.",
-      "ru": "Чёрная компактная посудомойка Philco PHLJ05N на 5 комплектов, 6 программ, 220 В. Габариты по карточке: 55 × 34,5 × 50 см. Куплена в апреле 2026 года, состояние отличное. В подарок: тарелки, миски и 4 кружки; столовые приборы IKEA (вилки, ложки, ножи); 3 кухонных ножа IKEA; скалка, венчик, сито, ножницы и толкушка; таблетки для посудомойки. Всё икеевское хорошего качества, в Аргентине IKEA не продаётся."
+      "es": "Lavavajillas compacto negro Philco PHLJ05N de 5 cubiertos, 6 programas, 220 V. Medidas según ficha: 55 × 34,5 × 50 cm. Comprado en abril de 2026, estado excelente. De regalo: platos, bols y 4 tazas con escurridor negro; cubiertos IKEA (tenedores, cucharas y cuchillos); 3 cuchillos de cocina IKEA; palo de amasar, batidor, colador, tijera y pisapapas; pastillas para lavavajillas. Lo de IKEA es de buena calidad y en Argentina no se vende.",
+      "ru": "Чёрная компактная посудомойка Philco PHLJ05N на 5 комплектов, 6 программ, 220 В. Габариты по карточке: 55 × 34,5 × 50 см. Куплена в апреле 2026 года, состояние отличное. В подарок: тарелки, миски и 4 кружки вместе с чёрной сушилкой для посуды; столовые приборы IKEA (вилки, ложки, ножи); 3 кухонных ножа IKEA; скалка, венчик, сито, ножницы и толкушка; таблетки для посудомойки. Всё икеевское хорошего качества, в Аргентине IKEA не продаётся."
     },
     "medidas": "55×35×50",
     "peso": 17,
@@ -266,16 +339,18 @@
     "nuevo_fuente": "Provincia Compras",
     "usdt": 114,
     "lista": [
-      1,
+      20,
       8,
       6,
       7,
       4,
       5,
+      1,
       2,
       3
     ],
     "rotulo": [
+      20,
       8
     ]
   }
