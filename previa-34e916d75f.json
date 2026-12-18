@@ -361,7 +361,7 @@
     "precio": 75000,
     "usdt": 45,
     "status": "disponible",
-    "fotos": 4,
+    "fotos": 5,
     "visible": true,
     "titulo": {
       "es": "Ollas y sartén + set IKEA, balanza y rallador de regalo",
@@ -372,8 +372,8 @@
       "ru": "Хорошее"
     },
     "desc": {
-      "es": "Todo junto, 5 piezas. Medidas de diámetro:\n\n• Olla grande con tapa de vidrio: 26 cm\n• Olla gris Hudson con tapa de vidrio: 24 cm\n• Olla Bellagio con tapa de vidrio: 20 cm\n• Jarro Hudson con tapa de vidrio: 18 cm\n• Sartén: 24 cm\n\nDe regalo:\n• Set gris IKEA de 5 utensilios: espátula, cucharón, cuchara, cuchara para pasta y pinza\n• Balanza digital de cocina SF-400: hasta 10 kg, precisión 1 g\n• Rallador",
-      "ru": "Всё вместе, 5 предметов. Размеры — диаметр:\n\n• Большая кастрюля со стеклянной крышкой: 26 см\n• Серая кастрюля Hudson со стеклянной крышкой: 24 см\n• Кастрюля Bellagio со стеклянной крышкой: 20 см\n• Ковш Hudson со стеклянной крышкой: 18 см\n• Сковорода: 24 см\n\nВ подарок:\n• Серый набор IKEA из 5 предметов: лопатка, половник, ложка, ложка для пасты и щипцы\n• Электронные кухонные весы SF-400: до 10 кг, точность 1 г\n• Тёрка"
+      "es": "Todo junto, 5 piezas. Medidas de diámetro:\n\n• Olla grande con tapa de vidrio: 26 cm\n• Olla gris Hudson con tapa de vidrio: 24 cm\n• Olla Bellagio con tapa de vidrio: 20 cm\n• Jarro Hudson con tapa de vidrio: 18 cm\n• Sartén: 24 cm\n\nDe regalo:\n• Set gris IKEA de 5 utensilios: espátula, cucharón, cuchara, cuchara para pasta y pinza\n• Balanza digital de cocina SF-400: hasta 10 kg, precisión 1 g\n• Rallador manual de tambor, a manivela",
+      "ru": "Всё вместе, 5 предметов. Размеры — диаметр:\n\n• Большая кастрюля со стеклянной крышкой: 26 см\n• Серая кастрюля Hudson со стеклянной крышкой: 24 см\n• Кастрюля Bellagio со стеклянной крышкой: 20 см\n• Ковш Hudson со стеклянной крышкой: 18 см\n• Сковорода: 24 см\n\nВ подарок:\n• Серый набор IKEA из 5 предметов: лопатка, половник, ложка, ложка для пасты и щипцы\n• Электронные кухонные весы SF-400: до 10 кг, точность 1 г\n• Ручная барабанная тёрка"
     },
     "nota": {
       "es": "Precio por todo",
@@ -384,12 +384,14 @@
       25,
       21,
       23,
+      26,
       1
     ],
     "rotulo": [
       21,
       23,
-      25
+      25,
+      26
     ]
   },
   {
