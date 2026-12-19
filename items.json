@@ -227,7 +227,7 @@
       "precio": 75000,
       "usdt": 45,
       "status": "disponible",
-      "fotos": 3,
+      "fotos": 4,
       "visible": true,
       "titulo": {
         "es": "4 sillas Garden Life con almohadones de regalo",
@@ -248,11 +248,13 @@
       "transporte": "auto",
       "lista": [
         20,
+        22,
         21,
         1
       ],
       "rotulo": [
         20,
+        22,
         21
       ]
     },
