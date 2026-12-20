@@ -2,7 +2,7 @@
   "config": {
     "whatsapp": "5491132471322",
     "telegram": "imdmtrv",
-    "actualizado": "2026-12-18",
+    "actualizado": "2026-12-20",
     "nuevo_fecha": "2026-11",
     "usdt": 1670
   },
@@ -512,7 +512,7 @@
       "id": "22",
       "cat": "bebe",
       "precio": 55000,
-      "status": "disponible",
+      "status": "vendido",
       "fotos": 6,
       "visible": true,
       "titulo": {
@@ -747,7 +747,7 @@
       "id": "63",
       "cat": "bebe",
       "precio": 8000,
-      "status": "disponible",
+      "status": "vendido",
       "fotos": 2,
       "visible": true,
       "titulo": {
