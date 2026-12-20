@@ -487,7 +487,7 @@
       "id": "05",
       "cat": "bebe",
       "precio": 149000,
-      "status": "disponible",
+      "status": "vendido",
       "fotos": 15,
       "visible": true,
       "titulo": {
@@ -598,7 +598,7 @@
       "id": "18",
       "cat": "bebe",
       "precio": 25000,
-      "status": "disponible",
+      "status": "vendido",
       "fotos": 5,
       "visible": true,
       "titulo": {
@@ -723,7 +723,7 @@
       "id": "42",
       "cat": "bebe",
       "precio": 25000,
-      "status": "disponible",
+      "status": "vendido",
       "fotos": 3,
       "visible": true,
       "titulo": {
@@ -769,7 +769,7 @@
       "id": "64",
       "cat": "bebe",
       "precio": 8000,
-      "status": "disponible",
+      "status": "vendido",
       "fotos": 2,
       "visible": true,
       "titulo": {
