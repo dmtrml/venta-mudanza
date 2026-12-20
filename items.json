@@ -1,1283 +1,1285 @@
 {
-  "config": {
-    "whatsapp": "5491132471322",
-    "telegram": "imdmtrv",
-    "actualizado": "2026-12-20",
-    "nuevo_fecha": "2026-11",
-    "usdt": 1670
+ "config": {
+  "whatsapp": "5491132471322",
+  "telegram": "imdmtrv",
+  "actualizado": "2026-12-20",
+  "nuevo_fecha": "2026-11",
+  "usdt": 1670
+ },
+ "categorias": [
+  {
+   "id": "bebe",
+   "es": "Bebés y niños",
+   "ru": "Детское"
   },
-  "categorias": [
+  {
+   "id": "electro",
+   "es": "Electrodomésticos",
+   "ru": "Бытовая техника"
+  },
+  {
+   "id": "cocina",
+   "es": "Cocina",
+   "ru": "Кухня"
+  },
+  {
+   "id": "herramientas",
+   "es": "Herramientas",
+   "ru": "Инструменты"
+  },
+  {
+   "id": "electronica",
+   "es": "Electrónica",
+   "ru": "Электроника"
+  },
+  {
+   "id": "deportes",
+   "es": "Deportes",
+   "ru": "Спорт"
+  },
+  {
+   "id": "hogar",
+   "es": "Casa",
+   "ru": "Для дома"
+  }
+ ],
+ "items": [
+  {
+   "id": "34",
+   "cat": "electro",
+   "precio": 668000,
+   "usdt": 400,
+   "status": "reservado",
+   "fotos": 9,
+   "visible": true,
+   "titulo": {
+    "es": "Heladera Whirlpool No Frost 340 L, acero inoxidable",
+    "ru": "Холодильник Whirlpool No Frost 340 л, нержавейка"
+   },
+   "estado": {
+    "es": "Excelente",
+    "ru": "Отличное"
+   },
+   "desc": {
+    "es": "Heladera Whirlpool WRM39CKDIM No Frost de 340 litros, con freezer arriba, color acero inoxidable. Mide 170 cm de alto, 62 cm de ancho y 71 cm de profundidad. Comprada nueva en enero de 2025, excelente estado. Se entrega a fines de diciembre o principios de enero, a coordinar.",
+    "ru": "Холодильник Whirlpool WRM39CKDIM No Frost на 340 литров, морозилка сверху, цвет нержавеющая сталь. Высота 170 см, ширина 62 см, глубина 71 см. Куплен новым в январе 2025 года, состояние отличное. Отдам в конце декабря или начале января, дату согласуем."
+   },
+   "transporte": "auto",
+   "anio": 2025,
+   "probar": true,
+   "lista": [
+    22,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "rotulo": [
+    22
+   ],
+   "medidas": "62×71×170",
+   "peso": 58
+  },
+  {
+   "id": "35",
+   "cat": "electro",
+   "precio": 500000,
+   "usdt": 300,
+   "status": "reservado",
+   "fotos": 6,
+   "visible": true,
+   "titulo": {
+    "es": "Lavarropas BGH inverter 6 kg + tender, mopa y jabón de regalo",
+    "ru": "Стиральная машина BGH inverter 6 кг + сушилка, швабра и гель в подарок"
+   },
+   "estado": {
+    "es": "Excelente",
+    "ru": "Отличное"
+   },
+   "desc": {
+    "es": "Lavarropas BGH BWFI06W24AR de carga frontal, 6 kg, 1000 rpm, motor inverter, 12 programas. Comprado nuevo en enero de 2025, excelente estado. De regalo: tender plegable para la ropa, mopa con balde escurridor y jabón líquido concentrado nuevo. Se entrega a fines de diciembre o principios de enero, a coordinar.",
+    "ru": "Стиральная машина BGH BWFI06W24AR с фронтальной загрузкой, 6 кг, 1000 об/мин, инверторный мотор, 12 программ. Куплена новой в январе 2025 года, состояние отличное. В подарок складная сушилка для белья, швабра с ведром и отжимом и новый концентрированный гель для стирки. Отдам в конце декабря или начале января, дату согласуем."
+   },
+   "transporte": "auto",
+   "anio": 2025,
+   "probar": true,
+   "lista": [
+    21,
+    1,
+    2,
+    3,
+    4,
+    22
+   ],
+   "rotulo": [
+    21,
+    22
+   ]
+  },
+  {
+   "id": "37",
+   "cat": "hogar",
+   "precio": 585000,
+   "usdt": 350,
+   "status": "reservado",
+   "fotos": 6,
+   "visible": true,
+   "titulo": {
+    "es": "Cama Queen 160 × 200: colchón + sommier + ropa de cama de regalo",
+    "ru": "Кровать 160 × 200: матрас + основание + постельное в подарок"
+   },
+   "estado": {
+    "es": "Excelente",
+    "ru": "Отличное"
+   },
+   "desc": {
+    "es": "Conjunto Deseo Coral Premium Queen 160 × 200: colchón de firmeza media, no se hunde, y base de sommier en dos partes, fácil de trasladar. Excelente estado. De regalo: 2 almohadas grandes y 2 angostas con fundas de algodón; juego gris IKEA (2 fundas de almohada, funda de acolchado y 2 sábanas ajustables); ropa de cama estampada; manta fina a rayas; frazada abrigada y suave color crema, tamaño Queen, en perfecto estado; protector de colchón Queen impermeable. Se entrega a fines de diciembre o principios de enero, a coordinar.",
+    "ru": "Комплект Deseo Coral Premium Queen 160 × 200: матрас умеренной жёсткости, не проваливается, и основание из двух частей, его удобно перевозить. Состояние отличное. В подарок: 2 большие и 2 узкие подушки с хлопковыми наволочками; серый комплект IKEA (2 наволочки, пододеяльник и 2 простыни на резинке); бельё с рисунком; тонкий полосатый плед; тёплый мягкий плед молочного цвета, размер Queen, в идеальном состоянии; непромокаемый наматрасник Queen. Отдам в конце декабря или начале января, дату согласуем."
+   },
+   "medidas": "160×200",
+   "transporte": "auto",
+   "lista": [
+    8,
+    1,
+    5,
+    2,
+    3,
+    4
+   ],
+   "rotulo": [
+    8
+   ]
+  },
+  {
+   "id": "25",
+   "cat": "hogar",
+   "precio": 134000,
+   "usdt": 80,
+   "status": "disponible",
+   "fotos": 4,
+   "visible": true,
+   "titulo": {
+    "es": "Mesa plegable tipo libro con ruedas y freno",
+    "ru": "Стол-книжка складной, на колёсиках со стопором"
+   },
+   "estado": {
+    "es": "Muy buen estado, con detalles mínimos",
+    "ru": "Хорошее, мелкие следы использования"
+   },
+   "desc": {
+    "es": "Mesa plegable tipo libro Starway Home Deco, con ruedas y freno. Abierta mide 118 × 80 cm, 74 cm de alto, para 4 personas. Plegada queda de unos 20 cm de ancho y casi no ocupa lugar. Comprada nueva en junio de 2025. De regalo, cosas de cocina: tapete para amasar, molde para 12 muffins, molde de corazones, molde para ravioles, jarra, jarra de 3 L, termo, 2 frascos con tapa y prensa francesa.",
+    "ru": "Стол-книжка Starway Home Deco на колёсиках со стопором. В разложенном виде 118 × 80 см, высота 74 см, на 4 человек. В сложенном ширина около 20 см, почти не занимает места. Куплен новым в июне 2025 года. В подарок вещи для кухни: коврик для теста, форма для 12 кексов, форма «сердечки», форма для пельменей, кувшин, кувшин на 3 л, термос, 2 банки с крышками и френч-пресс."
+   },
+   "transporte": "auto",
+   "anio": 2025,
+   "lista": [
+    20,
+    21,
+    2,
+    1
+   ],
+   "rotulo": [
+    20,
+    21
+   ],
+   "medidas": "118×80×74"
+  },
+  {
+   "id": "26",
+   "cat": "hogar",
+   "precio": 117000,
+   "usdt": 70,
+   "status": "disponible",
+   "fotos": 6,
+   "visible": true,
+   "titulo": {
+    "es": "Mueble escritorio extensible con armario de 2 puertas",
+    "ru": "Раздвижной стол-тумба со шкафом на 2 дверцы"
+   },
+   "estado": {
+    "es": "Muy buen estado, con detalles mínimos",
+    "ru": "Хорошее, мелкие следы использования"
+   },
+   "desc": {
+    "es": "Mueble 2 en 1: cerrado es un armario de dos puertas con estante, abierto es un escritorio cómodo para trabajar. Cerrado mide 90 × 45 cm, 77 cm de alto. Comprado nuevo en febrero de 2025. De regalo: 4 cajas de tela IKEA de distintos tamaños, 6 organizadores con divisiones y 2 estantes metálicos.",
+    "ru": "Мебель 2 в 1: в сложенном виде тумба с двумя дверцами и полкой, в разложенном удобный рабочий стол. В сложенном виде 90 × 45 см, высота 77 см. Куплен новым в феврале 2025 года. В подарок: 4 тканевые коробки IKEA разного размера, 6 органайзеров с ячейками и 2 металлические полочки."
+   },
+   "transporte": "auto",
+   "anio": 2025,
+   "lista": [
+    20,
+    21,
+    22,
+    1,
+    3,
+    2
+   ],
+   "rotulo": [
+    20,
+    21,
+    22
+   ],
+   "medidas": "90×45×77"
+  },
+  {
+   "id": "38",
+   "cat": "hogar",
+   "precio": 75000,
+   "usdt": 45,
+   "status": "disponible",
+   "fotos": 4,
+   "visible": true,
+   "titulo": {
+    "es": "4 sillas Garden Life con almohadones de regalo",
+    "ru": "4 стула Garden Life + мягкие подушки в подарок"
+   },
+   "estado": {
+    "es": "Muy buen estado",
+    "ru": "Хорошее"
+   },
+   "desc": {
+    "es": "Cuatro sillas plásticas blancas Garden Life Allegra Master con apoyabrazos, para cocina, balcón o patio. Son apilables. A una le falta una «orejita» de plástico en el respaldo: vino así, es solo estético, y si querés se puede cortar la otra para que quede simétrica. De regalo, almohadones.",
+    "ru": "Четыре белых пластиковых стула Garden Life Allegra Master с подлокотниками, для кухни, балкона или двора. Складываются стопкой. У одного нет пластикового «ушка» на спинке: таким он пришёл в комплекте, это только внешний вид, при желании второе можно спилить для симметрии. В подарок мягкие подушки."
+   },
+   "nota": {
+    "es": "Precio por las 4",
+    "ru": "Цена за все 4"
+   },
+   "transporte": "auto",
+   "lista": [
+    20,
+    22,
+    21,
+    1
+   ],
+   "rotulo": [
+    20,
+    22,
+    21
+   ]
+  },
+  {
+   "id": "65",
+   "cat": "hogar",
+   "precio": 42000,
+   "usdt": 25,
+   "status": "disponible",
+   "fotos": 6,
+   "visible": true,
+   "titulo": {
+    "es": "2 organizadores negros con ruedas: de 5 y 3 estantes",
+    "ru": "2 этажерки с колёсиками: на 5 полок и на 3 полки"
+   },
+   "estado": {
+    "es": "Muy buen estado",
+    "ru": "Хорошее"
+   },
+   "desc": {
+    "es": "Dos organizadores plásticos negros con manijas, para cocina, baño o lavadero.\n\n• Grande, 5 estantes: 15 USDT. Mide 34 cm de largo, 26 cm de ancho y 126 cm de alto.\n• Chico, 3 estantes: 10 USDT. Mide 34 cm de largo, 24 cm de ancho y 65 cm de alto.\n\nCada uno viene con patas para apoyar en el piso y con 4 ruedas para atornillar. Se pueden llevar juntos o por separado.",
+    "ru": "Две чёрные пластиковые этажерки с ручками, для кухни, ванной или прачечной.\n\n• Большая, 5 полок: 15 USDT. Длина 34 см, ширина 26 см, высота 126 см.\n• Маленькая, 3 полки: 10 USDT. Длина 34 см, ширина 24 см, высота 65 см.\n\nУ каждой есть ножки, чтобы ставить на пол, и 4 колёсика, их можно прикрутить. Можно взять обе или одну."
+   },
+   "medidas": "34×26×126 + 34×24×65",
+   "nuevo_fecha": "2026-12",
+   "transporte": "auto",
+   "lista": [
+    24,
+    22,
+    4,
+    5,
+    21,
+    23
+   ],
+   "rotulo": [
+    21,
+    22,
+    23,
+    24
+   ],
+   "nota": {
+    "es": "Los dos. Por separado: grande 15 USDT, chico 10 USDT",
+    "ru": "За обе. По отдельности: большая 15 USDT, маленькая 10 USDT"
+   }
+  },
+  {
+   "id": "67",
+   "cat": "hogar",
+   "precio": 17000,
+   "usdt": 10,
+   "status": "disponible",
+   "fotos": 5,
+   "visible": true,
+   "titulo": {
+    "es": "Mesita plegable para cama, desayuno y notebook",
+    "ru": "Столик для кровати складной, для завтрака и ноутбука"
+   },
+   "estado": {
+    "es": "Buen estado",
+    "ru": "Хорошее"
+   },
+   "desc": {
+    "es": "Mesita bandeja para usar en la cama, el sillón o el piso: para desayunar, trabajar con la notebook o leer. Mide 60 cm de largo, 40 cm de ancho y 25 cm de alto. Tiene ranura para apoyar la tablet o el celular, portavasos y patas plegables. Color blanco símil madera. Buen estado. De regalo: bolso Targus para notebook, con correa para el hombro.",
+    "ru": "Столик-поднос для кровати, дивана или пола: позавтракать, поработать за ноутбуком или почитать. Длина 60 см, ширина 40 см, высота 25 см. Есть прорезь-подставка для планшета или телефона, подстаканник, ножки складываются. Цвет белый под дерево. Состояние хорошее. В подарок: сумка Targus для ноутбука с плечевым ремнём."
+   },
+   "medidas": "60×40×25",
+   "nuevo_fecha": "2026-12",
+   "transporte": "moto",
+   "lista": [
+    20,
+    21,
+    22,
+    1,
+    2
+   ],
+   "rotulo": [
+    20,
+    21,
+    22
+   ]
+  },
+  {
+   "id": "27",
+   "cat": "cocina",
+   "precio": 117000,
+   "usdt": 70,
+   "status": "reservado",
+   "fotos": 4,
+   "visible": true,
+   "titulo": {
+    "es": "Microondas Vitta 23 L digital + tapa antisalpicaduras",
+    "ru": "Микроволновка Vitta 23 л + крышка от брызг в подарок"
+   },
+   "estado": {
+    "es": "Excelente",
+    "ru": "Отличное"
+   },
+   "desc": {
+    "es": "Microondas Vitta VIT-MW2XLX001 de 23 litros, blanco, con panel digital. Comprado nuevo en enero de 2025, excelente estado. De regalo, tapa antisalpicaduras.",
+    "ru": "Микроволновка Vitta VIT-MW2XLX001 на 23 литра, белая, с цифровой панелью. Куплена новой в январе 2025 года, состояние отличное. В подарок крышка от брызг."
+   },
+   "transporte": "auto",
+   "anio": 2025,
+   "probar": true,
+   "lista": [
+    20,
+    1,
+    2,
+    3
+   ],
+   "rotulo": [
+    20
+   ]
+  },
+  {
+   "id": "29",
+   "cat": "cocina",
+   "precio": 42000,
+   "usdt": 25,
+   "status": "reservado",
+   "fotos": 2,
+   "visible": true,
+   "titulo": {
+    "es": "Pava eléctrica Unnic 1,7 L táctil con control de temperatura",
+    "ru": "Электрочайник Unnic 1,7 л, сенсорный, с выбором температуры"
+   },
+   "estado": {
+    "es": "Muy buen estado",
+    "ru": "Хорошее"
+   },
+   "desc": {
+    "es": "Pava eléctrica Unnic de 1,7 litros con panel táctil, pantalla y control de temperatura, ideal para el mate. Comprada nueva en enero de 2026.",
+    "ru": "Электрочайник Unnic на 1,7 литра с сенсорным управлением, дисплеем и выбором температуры. Куплен новым в январе 2026 года."
+   },
+   "transporte": "moto",
+   "anio": 2026,
+   "probar": true,
+   "lista": [
+    20,
+    1
+   ],
+   "rotulo": [
+    20
+   ]
+  },
+  {
+   "id": "32",
+   "cat": "cocina",
+   "precio": 75000,
+   "usdt": 45,
+   "status": "reservado",
+   "fotos": 5,
+   "visible": true,
+   "titulo": {
+    "es": "Ollas y sartén + set IKEA, balanza y rallador de regalo",
+    "ru": "Кастрюли и сковорода + набор IKEA, весы и тёрка в подарок"
+   },
+   "estado": {
+    "es": "Buen estado",
+    "ru": "Хорошее"
+   },
+   "desc": {
+    "es": "Todo junto, 5 piezas. Medidas de diámetro:\n\n• Olla grande con tapa de vidrio: 26 cm\n• Olla gris Hudson con tapa de vidrio: 24 cm\n• Olla Bellagio con tapa de vidrio: 20 cm\n• Jarro Hudson con tapa de vidrio: 18 cm\n• Sartén: 24 cm\n\nDe regalo:\n• Set gris IKEA de 5 utensilios: espátula, cucharón, cuchara, cuchara para pasta y pinza\n• Balanza digital de cocina SF-400: hasta 10 kg, precisión 1 g\n• Rallador manual a manivela con 3 tambores intercambiables",
+    "ru": "Всё вместе, 5 предметов. Размеры — диаметр:\n\n• Большая кастрюля со стеклянной крышкой: 26 см\n• Серая кастрюля Hudson со стеклянной крышкой: 24 см\n• Кастрюля Bellagio со стеклянной крышкой: 20 см\n• Ковш Hudson со стеклянной крышкой: 18 см\n• Сковорода: 24 см\n\nВ подарок:\n• Серый набор IKEA из 5 предметов: лопатка, половник, ложка, ложка для пасты и щипцы\n• Электронные кухонные весы SF-400: до 10 кг, точность 1 г\n• Ручная барабанная тёрка с 3 сменными барабанами"
+   },
+   "nota": {
+    "es": "Precio por todo",
+    "ru": "Цена за всё"
+   },
+   "transporte": "auto",
+   "lista": [
+    25,
+    21,
+    23,
+    26,
+    1
+   ],
+   "rotulo": [
+    21,
+    23,
+    25,
+    26
+   ]
+  },
+  {
+   "id": "03",
+   "cat": "electro",
+   "precio": 300000,
+   "status": "reservado",
+   "fotos": 8,
+   "visible": true,
+   "titulo": {
+    "es": "Lavavajillas Philco + vajilla y cubiertos IKEA de regalo",
+    "ru": "Посудомойка Philco + посуда и приборы IKEA в подарок"
+   },
+   "estado": {
+    "es": "Excelente",
+    "ru": "Отличное"
+   },
+   "desc": {
+    "es": "Lavavajillas compacto negro Philco PHLJ05N de 5 cubiertos, 6 programas, 220 V. Medidas según ficha: 55 × 34,5 × 50 cm. Comprado en abril de 2026, estado excelente. Se puede conectar a la canilla o usar con el recipiente plegable para agua, que va incluido (en la foto), así que es cómodo ponerlo en cualquier cocina. La manguera de desagüe mide unos 2 metros: si no hay dónde conectarla al desagüe, se apoya en la bacha.\n\nDe regalo: platos, bols y 4 tazas con escurridor negro; cubiertos IKEA (tenedores, cucharas y cuchillos); 3 cuchillos de cocina IKEA; palo de amasar, batidor, colador, tijera y pisapapas; pastillas para lavavajillas. Lo de IKEA es de buena calidad y en Argentina no se vende.",
+    "ru": "Чёрная компактная посудомойка Philco PHLJ05N на 5 комплектов, 6 программ, 220 В. Габариты по карточке: 55 × 34,5 × 50 см. Куплена в апреле 2026 года, состояние отличное. Её можно подключить к крану или использовать со складной ёмкостью для воды, она идёт в комплекте (на фото), поэтому её удобно поставить на любой кухне. Сливной шланг около 2 метров: если подключиться к канализации негде, его можно просто направить в раковину.\n\nВ подарок: тарелки, миски и 4 кружки вместе с чёрной сушилкой для посуды; столовые приборы IKEA (вилки, ложки, ножи); 3 кухонных ножа IKEA; скалка, венчик, сито, ножницы и толкушка; таблетки для посудомойки. Всё икеевское хорошего качества, в Аргентине IKEA не продаётся."
+   },
+   "medidas": "55×35×50",
+   "peso": 17,
+   "transporte": "auto",
+   "anio": 2026,
+   "probar": true,
+   "usdt": 180,
+   "lista": [
+    20,
+    8,
+    6,
+    7,
+    5,
+    1,
+    2,
+    3
+   ],
+   "rotulo": [
+    20,
+    8
+   ]
+  },
+  {
+   "id": "05",
+   "cat": "bebe",
+   "precio": 149000,
+   "status": "vendido",
+   "fotos": 15,
+   "visible": true,
+   "titulo": {
+    "es": "Cochecito Carestino London 3 en 1 + hamaca de regalo",
+    "ru": "Коляска Carestino London 3 в 1 + гамак в подарок"
+   },
+   "estado": {
+    "es": "Buen estado",
+    "ru": "Хорошее"
+   },
+   "desc": {
+    "es": "Cochecito Carestino London 3 en 1: asiento, moisés y huevito, las tres partes completas. Incluye cobertor de lluvia. Buen estado: tiene señales de uso, nada que afecte su funcionamiento. De regalo: hamaca colgante de tela para bebé, con barra de madera y cadena para colgar (últimas fotos).",
+    "ru": "Коляска 3 в 1 Carestino London: прогулочный блок, люлька и автокресло-переноска, все три части на месте. В комплекте дождевик. Состояние хорошее: есть следы использования, на работу ничего не влияет. В подарок подвесной тканевый гамак для малыша с деревянной перекладиной и цепью для подвеса (последние фото)."
+   },
+   "medidas": "85×50×40 + 85×40×25 + 70×45×60",
+   "peso": 20,
+   "transporte": "auto",
+   "anio": 2024,
+   "usdt": 90
+  },
+  {
+   "id": "22",
+   "cat": "bebe",
+   "precio": 55000,
+   "status": "vendido",
+   "fotos": 6,
+   "visible": true,
+   "titulo": {
+    "es": "Set de psicomotricidad: escalera + rampa + tren y juguetes de regalo",
+    "ru": "Мягкие модули: лесенка + горка + паровозик и игрушки в подарок"
+   },
+   "estado": {
+    "es": "Muy buen estado",
+    "ru": "Хорошее"
+   },
+   "desc": {
+    "es": "Set de dos módulos blandos de goma espuma: escalera de tres escalones (rosa terracota) y rampa (superficie turquesa, laterales beige). Muy buen estado. De regalo, juguetes: tren de arrastre con vagón encastre y bloques (últimas fotos), bowling de plástico, libros infantiles, cubo Rubik, tubos sensoriales extensibles y varios juguetes chicos.",
+    "ru": "Набор из двух мягких модулей: трёхступенчатая лесенка (терракотово-розовая) и наклонная горка (бирюзовый верх, бежевые боковины). Состояние хорошее. В подарок игрушки: паровозик с вагоном-сортером и фигурками (последние фото), пластиковый боулинг, детские книжки, кубик Рубика, растягивающиеся трубки-поп-тьюбы и разные мелкие игрушки."
+   },
+   "medidas": "60×60×30 + 60×55×30",
+   "transporte": "auto",
+   "anio": 2026,
+   "usdt": 33
+  },
+  {
+   "id": "57",
+   "cat": "bebe",
+   "precio": 60000,
+   "status": "disponible",
+   "fotos": 5,
+   "visible": true,
+   "titulo": {
+    "es": "3 mamaderas Dr. Brown's Options+ 270 ml, nuevas",
+    "ru": "3 новые бутылочки Dr. Brown's Options+ 270 мл"
+   },
+   "estado": {
+    "es": "Nuevo",
+    "ru": "Новое"
+   },
+   "nota": {
+    "es": "Precio por las tres",
+    "ru": "Цена за все три"
+   },
+   "desc": {
+    "es": "Vendo 3 mamaderas grandes Dr. Brown's Options+ Boca Ancha (270 ml / 9 oz) con sistema anticólicos, nuevas sin uso.\n\nEran parte de un set de 5 unidades comprado en Chile: usamos solo las 2 chiquitas y estas 3 grandes quedaron guardadas en sus bolsitas individuales, nunca se sacaron ni se lavaron.\n\nIncluye:\n• 3 mamaderas completas con tetina nivel 1 (0m+) y sistema de ventilación interno\n• 1 tetina extra nivel 2 (3m+)\n• 1 tapa de viaje\n• 1 cepillo para limpiar el sistema de ventilación\n\nTodo nuevo, en sus bolsitas.",
+    "ru": "Продаю 3 большие бутылочки Dr. Brown's Options+ с широким горлом (270 мл / 9 oz) и системой против колик, новые, не пользовались.\n\nОни были частью набора из 5 бутылочек, купленного в Чили: мы пользовались только 2 маленькими, а эти 3 большие так и лежали в индивидуальных пакетиках, их не доставали и не мыли.\n\nВ комплекте:\n• 3 бутылочки в сборе с соской уровня 1 (0+ мес.) и внутренним клапаном\n• дополнительная соска уровня 2 (3+ мес.)\n• дорожная крышка\n• ёршик для чистки клапана\n\nВсё новое, в пакетиках."
+   },
+   "medidas": "25×20×12",
+   "peso": 0.6,
+   "transporte": "moto",
+   "anio": 2025,
+   "usdt": 36,
+   "lista": [
+    21,
+    20,
+    1,
+    2,
+    3
+   ],
+   "rotulo": [
+    21,
+    20
+   ]
+  },
+  {
+   "id": "12",
+   "cat": "bebe",
+   "precio": 40000,
+   "status": "vendido",
+   "fotos": 3,
+   "visible": true,
+   "titulo": {
+    "es": "Silla de comer Mega Baby Roma, plegable y reclinable",
+    "ru": "Складной стульчик для кормления Mega Baby Roma"
+   },
+   "estado": {
+    "es": "Buen estado",
+    "ru": "Хорошее"
+   },
+   "desc": {
+    "es": "Silla de comer plegable, con altura regulable y respaldo reclinable. Buen estado, con señales de uso.",
+    "ru": "Складной стульчик для кормления: регулируемая высота, откидная спинка. Состояние хорошее, есть следы использования."
+   },
+   "medidas": "85×50×30",
+   "peso": 8,
+   "transporte": "auto",
+   "anio": 2025
+  },
+  {
+   "id": "18",
+   "cat": "bebe",
+   "precio": 25000,
+   "status": "vendido",
+   "fotos": 5,
+   "visible": true,
+   "titulo": {
+    "es": "Bañera plegable Carestino + pizarra mágica de regalo",
+    "ru": "Складная ванночка Carestino + магнитная доска в подарок"
+   },
+   "estado": {
+    "es": "Con detalles de uso",
+    "ru": "Следы использования"
+   },
+   "desc": {
+    "es": "Bañera plegable Carestino, versión anterior, similar a la actual Bañera Plegable con Soporte Aguamarina. Tiene señales de uso que no afectan su funcionamiento. De regalo: pizarra mágica magnética (ranita).",
+    "ru": "Складная детская ванночка Carestino предыдущей модели, похожа на нынешнюю Bañera Plegable con Soporte Aguamarina. Есть следы использования, на функциональность не влияют. В подарок магнитная доска для рисования «Лягушка»."
+   },
+   "medidas": "80×50×15",
+   "peso": 3,
+   "transporte": "auto",
+   "anio": 2024,
+   "usdt": 15
+  },
+  {
+   "id": "10",
+   "cat": "bebe",
+   "precio": 15000,
+   "status": "vendido",
+   "fotos": 2,
+   "visible": true,
+   "titulo": {
+    "es": "Pelela Love 3 en 1 rosa con reductor y banquito",
+    "ru": "Розовый горшок Love 3 в 1 с накладкой и ступенькой"
+   },
+   "estado": {
+    "es": "Casi sin uso",
+    "ru": "Почти не использовался"
+   },
+   "desc": {
+    "es": "Pelela, reductor de inodoro y banquito; depósito desmontable. Casi sin uso, muy buen estado.",
+    "ru": "Горшок, накладка на унитаз и подставка-ступенька, съёмный контейнер. Почти не использовался, состояние хорошее."
+   },
+   "medidas": "35×30×30",
+   "peso": 1.2,
+   "transporte": "moto",
+   "anio": 2026
+  },
+  {
+   "id": "ropa",
+   "cat": "bebe",
+   "precio": 18000,
+   "status": "disponible",
+   "fotos": 6,
+   "visible": false,
+   "titulo": {
+    "es": "Lote ropa de bebé talle 74 / 9 meses: 3 enteritos + zapatitos",
+    "ru": "Лот детской одежды, размер 74 / 9 мес.: 3 комбинезона + пинетки"
+   },
+   "estado": {
+    "es": "Buen estado",
+    "ru": "Хорошее"
+   },
+   "nota": {
+    "es": "Precio por todo el lote",
+    "ru": "Цена за весь лот"
+   },
+   "desc": {
+    "es": "Lote de ropa de bebé, todo en buen estado: enterito térmico, talle aproximado 74; enterito Carter's, la etiqueta dice 9 meses pero es chico (en nuestro caso se usó aproximadamente desde los 5 meses); pijama enterito térmico H&M con conejito, talle 74, con pies antideslizantes; zapatitos tipo media, plantilla de 12,5 cm. Precio por el lote completo. Si te interesa alguna prenda suelta, consultame.",
+    "ru": "Лот детской одежды, всё в хорошем состоянии: тёплый комбинезон, размер примерно 74; комбинезон Carter's, на бирке 9 месяцев, но маломерит (мы носили примерно с 5 месяцев); тёплая пижама-комбинезон H&M с зайчиком, размер 74, с нескользящими стопами; пинетки-носочки, стелька 12,5 см. Цена за весь лот. Если интересует отдельная вещь, напишите."
+   },
+   "medidas": "30×25×15",
+   "peso": 1,
+   "transporte": "moto",
+   "usdt": 11
+  },
+  {
+   "id": "15",
+   "cat": "bebe",
+   "precio": 60000,
+   "status": "vendido",
+   "fotos": 5,
+   "visible": true,
+   "titulo": {
+    "es": "Corralito 150 × 150 cm + juguetes y alfombra de regalo",
+    "ru": "Манеж 150 × 150 см + игрушки и коврик в подарок"
+   },
+   "estado": {
+    "es": "Con detalles de uso",
+    "ru": "Следы использования"
+   },
+   "desc": {
+    "es": "Corralito Genialoso de 150 × 150 × 55 cm, MDF de 9 mm, 8 paneles, sin pintar y con bordes redondeados. Tiene marcas y señales de uso, cumple perfectamente su función. De regalo, una alfombra de juego de aprox. 180 × 120 cm y juguetes: casita encastre, pirámide de aros, carrito de supermercado infantil, peluches, juguetes de tela con sonido y mordillos.",
+    "ru": "Манеж-ограждение Genialoso 150 × 150 × 55 см из МДФ толщиной 9 мм, 8 секций, неокрашенный, со скруглёнными краями. Есть потёртости и следы использования, свою функцию выполняет полностью. В подарок игровой коврик примерно 180 × 120 см и игрушки: домик-сортер, пирамидка, детская тележка для покупок, мягкие игрушки, шуршалки и грызунки."
+   },
+   "medidas": "150×55×10",
+   "peso": 15,
+   "transporte": "auto",
+   "anio": 2025
+  },
+  {
+   "id": "17",
+   "cat": "bebe",
+   "precio": 18000,
+   "status": "vendido",
+   "fotos": 1,
+   "visible": true,
+   "titulo": {
+    "es": "Colchón de cuna 97 × 65 cm + 2 sábanas IKEA",
+    "ru": "Детский матрас 97 × 65 см + 2 простыни IKEA"
+   },
+   "estado": {
+    "es": "Buen estado",
+    "ru": "Хорошее"
+   },
+   "desc": {
+    "es": "Colchón infantil de 97 × 65 cm. Buen estado. De regalo, 2 sábanas de algodón IKEA.",
+    "ru": "Детский матрас 97 × 65 см. Состояние хорошее. В подарок 2 хлопковые простыни IKEA."
+   },
+   "medidas": "97×65×10",
+   "peso": 3,
+   "transporte": "auto",
+   "anio": 2025
+  },
+  {
+   "id": "42",
+   "cat": "bebe",
+   "precio": 25000,
+   "status": "vendido",
+   "fotos": 3,
+   "visible": true,
+   "titulo": {
+    "es": "Hamaca colgante de tela para bebé",
+    "ru": "Подвесной тканевый гамак для малыша"
+   },
+   "estado": {
+    "es": "Muy buen estado",
+    "ru": "Хорошее"
+   },
+   "desc": {
+    "es": "Hamaca colgante de tela para bebé, con barra de madera y cadena para colgar (ver fotos). Tela limpia, estructura firme. Muy buen estado.",
+    "ru": "Подвесной тканевый гамак для малыша с деревянной перекладиной и цепью для подвеса (см. фото). Ткань чистая, конструкция крепкая. Состояние хорошее."
+   },
+   "medidas": "30×20×10",
+   "peso": 1.5,
+   "transporte": "moto",
+   "usdt": 15
+  },
+  {
+   "id": "63",
+   "cat": "bebe",
+   "precio": 8000,
+   "status": "vendido",
+   "fotos": 2,
+   "visible": true,
+   "titulo": {
+    "es": "Tren de arrastre con vagón encastre y bloques",
+    "ru": "Паровозик с вагоном-сортером и фигурками"
+   },
+   "estado": {
+    "es": "Buen estado",
+    "ru": "Хорошее"
+   },
+   "desc": {
+    "es": "Locomotora celeste con vagón encastre: la tapa amarilla tiene huecos de formas y adentro vienen los bloques (cubos, cilindros, triángulos, hexágonos). Se engancha y se arrastra. Buen estado, con señales de uso.",
+    "ru": "Голубой паровозик с вагоном-сортером: на жёлтой крышке отверстия разной формы, внутри фигурки (кубики, цилиндры, треугольники, шестигранники). Вагон цепляется, паровозик можно катать. Состояние хорошее, есть следы использования."
+   },
+   "transporte": "moto",
+   "usdt": 5
+  },
+  {
+   "id": "64",
+   "cat": "bebe",
+   "precio": 8000,
+   "status": "vendido",
+   "fotos": 2,
+   "visible": true,
+   "titulo": {
+    "es": "Pizarra mágica magnética de colores con lápiz (ranita)",
+    "ru": "Магнитная доска для рисования «Лягушка» с цветными линиями и стилусом"
+   },
+   "estado": {
+    "es": "Buen estado",
+    "ru": "Хорошее"
+   },
+   "desc": {
+    "es": "Pizarra magnética en forma de ranita: se dibuja con el lápiz atado y se borra con la barra deslizante de abajo. El trazo sale en colores. Funciona perfecto.",
+    "ru": "Магнитная доска в форме лягушки: рисуют стилусом на шнурке, стирают сдвижной планкой внизу. Линии получаются цветными. Работает отлично."
+   },
+   "transporte": "moto",
+   "usdt": 5
+  },
+  {
+   "id": "07",
+   "video": true,
+   "cat": "electro",
+   "precio": 290000,
+   "status": "vendido",
+   "fotos": 2,
+   "visible": true,
+   "titulo": {
+    "es": "Robot aspiradora Xiaomi Robot Vacuum S20+ con base",
+    "ru": "Робот-пылесос Xiaomi Robot Vacuum S20+ с базой"
+   },
+   "estado": {
+    "es": "Muy buen estado",
+    "ru": "Хорошее"
+   },
+   "desc": {
+    "es": "Robot aspiradora Xiaomi Robot Vacuum S20+ con base. La batería rinde bien, cepillos y filtro sin desgaste. De regalo, dos paños de repuesto nuevos para el trapeado. Muy buen estado.",
+    "ru": "Робот-пылесос Xiaomi Robot Vacuum S20+ с базой. Аккумулятор держит хорошо, щётки и фильтр не изношены. В подарок две новые запасные салфетки для мытья пола. Состояние хорошее."
+   },
+   "medidas": "35×35×10 + 40×35×40",
+   "peso": 9,
+   "transporte": "auto",
+   "anio": 2025,
+   "probar": true
+  },
+  {
+   "id": "04",
+   "cat": "electro",
+   "precio": 270000,
+   "status": "vendido",
+   "fotos": 2,
+   "visible": true,
+   "titulo": {
+    "es": "Deshumidificador Nappo NVD-298, 20 L/día",
+    "ru": "Осушитель воздуха Nappo NVD-298, 20 л/сутки"
+   },
+   "estado": {
+    "es": "Excelente",
+    "ru": "Отличное"
+   },
+   "desc": {
+    "es": "Deshumidificador blanco de 20 L/día, 350 W, depósito de 3 L y drenaje continuo. Superficie recomendada de hasta 55 m² (según el fabricante). Comprado en marzo de 2026, estado excelente.",
+    "ru": "Белый осушитель воздуха 20 л/сутки, 350 Вт, бак 3 л, возможен непрерывный слив воды. Рекомендуемая площадь до 55 м² (данные производителя). Куплен в марте 2026 года, состояние отличное."
+   },
+   "medidas": "35×27×55",
+   "peso": 12,
+   "transporte": "auto",
+   "anio": 2026,
+   "probar": true
+  },
+  {
+   "id": "11",
+   "cat": "electro",
+   "precio": 50000,
+   "status": "vendido",
+   "fotos": 3,
+   "visible": true,
+   "titulo": {
+    "es": "Máquina de coser portátil Smart Tech, 39 puntadas",
+    "ru": "Портативная швейная машинка Smart Tech, 39 строчек"
+   },
+   "estado": {
+    "es": "Excelente",
+    "ru": "Отличное"
+   },
+   "desc": {
+    "es": "Máquina de coser portátil Smart Tech FHSM-638 ST de 39 puntadas, con pedal y mesa de extensión. Comprada en febrero de 2026, estado excelente.",
+    "ru": "Портативная швейная машинка Smart Tech FHSM-638 ST, 39 видов строчек, с педалью и расширительным столиком. Куплена в феврале 2026 года, состояние отличное."
+   },
+   "medidas": "40×20×32",
+   "peso": 3.5,
+   "transporte": "moto",
+   "anio": 2026,
+   "probar": true
+  },
+  {
+   "id": "14",
+   "cat": "electro",
+   "precio": 40000,
+   "status": "vendido",
+   "fotos": 3,
+   "visible": true,
+   "titulo": {
+    "es": "Ventilador Delhi 3 en 1: de pie, turbo y pared",
+    "ru": "Вентилятор Delhi 3 в 1: напольный, турбо и настенный"
+   },
+   "estado": {
+    "es": "Muy buen estado",
+    "ru": "Хорошее"
+   },
+   "desc": {
+    "es": "Tres modos: de pie, turbo y de pared. Motor de 95 W, 3 velocidades, altura máxima de 1,70 m, altura regulable y modo oscilante. Muy buen estado.",
+    "ru": "Три варианта установки: на стойке, низкий «турбо» и настенный. Мотор 95 Вт, 3 скорости, высота до 1,70 м, регулировка высоты, поворотный режим. Состояние хорошее."
+   },
+   "medidas": "50×50×20 + 50×30×15",
+   "peso": 5,
+   "transporte": "auto",
+   "anio": 2025,
+   "probar": true
+  },
+  {
+   "id": "20",
+   "cat": "electro",
+   "precio": 10000,
+   "status": "disponible",
+   "fotos": 1,
+   "visible": true,
+   "titulo": {
+    "es": "Caloventor Dinax 2000 W",
+    "ru": "Тепловентилятор Dinax 2000 Вт"
+   },
+   "estado": {
+    "es": "Muy buen estado",
+    "ru": "Хорошее"
+   },
+   "desc": {
+    "es": "Caloventor eléctrico para calefaccionar ambientes, aprox. 2000 W. Muy buen estado, funciona.",
+    "ru": "Электрический тепловентилятор для обогрева комнаты, около 2000 Вт. Состояние хорошее, работает."
+   },
+   "medidas": "25×20×25",
+   "peso": 1.5,
+   "transporte": "moto",
+   "anio": 2024,
+   "probar": true,
+   "usdt": 6
+  },
+  {
+   "id": "33",
+   "cat": "electro",
+   "precio": 25000,
+   "status": "vendido",
+   "fotos": 1,
+   "visible": true,
+   "titulo": {
+    "es": "Plancha a vapor Ultracomb PL-4180, 2250 W",
+    "ru": "Паровой утюг Ultracomb PL-4180, 2250 Вт"
+   },
+   "estado": {
+    "es": "Muy buen estado",
+    "ru": "Хорошее"
+   },
+   "desc": {
+    "es": "Plancha a vapor Ultracomb PL-4180 de 2250 W, negra. Muy buen estado, funciona.",
+    "ru": "Паровой утюг Ultracomb PL-4180, 2250 Вт, чёрный. Состояние хорошее, работает."
+   },
+   "medidas": "30×13×15",
+   "peso": 1.2,
+   "transporte": "moto",
+   "anio": 2024,
+   "probar": true
+  },
+  {
+   "id": "09",
+   "cat": "cocina",
+   "precio": 40000,
+   "status": "vendido",
+   "fotos": 2,
+   "visible": true,
+   "titulo": {
+    "es": "Picadora de carne eléctrica Turboblender 1000 W",
+    "ru": "Электрическая мясорубка Turboblender 1000 Вт"
+   },
+   "estado": {
+    "es": "Regular",
+    "ru": "Среднее"
+   },
+   "desc": {
+    "es": "Picadora de carne eléctrica Turboblender TB-PM1000 de 1000 W. Estado regular.",
+    "ru": "Электрическая мясорубка Turboblender TB-PM1000, 1000 Вт. Состояние среднее."
+   },
+   "medidas": "35×20×30",
+   "peso": 3.5,
+   "transporte": "moto",
+   "anio": 2026,
+   "probar": true
+  },
+  {
+   "id": "08",
+   "cat": "cocina",
+   "precio": 22000,
+   "status": "vendido",
+   "fotos": 1,
+   "visible": true,
+   "titulo": {
+    "es": "Procesadora / picadora Sansei 400 W",
+    "ru": "Электрический измельчитель Sansei 400 Вт"
+   },
+   "estado": {
+    "es": "Excelente",
+    "ru": "Отличное"
+   },
+   "desc": {
+    "es": "Procesadora / picadora eléctrica Sansei de 400 W, cuchilla de acero inoxidable. Comprada en agosto de 2026, estado excelente.",
+    "ru": "Электрический измельчитель продуктов Sansei 400 Вт, нож из нержавеющей стали. Куплен в августе 2026 года, состояние отличное."
+   },
+   "medidas": "20×12×25",
+   "peso": 1,
+   "transporte": "moto",
+   "anio": 2026,
+   "probar": true,
+   "usdt": 14
+  },
+  {
+   "id": "19",
+   "cat": "cocina",
+   "precio": 20000,
+   "status": "vendido",
+   "fotos": 1,
+   "visible": true,
+   "titulo": {
+    "es": "Mixer de mano Winco",
+    "ru": "Погружной блендер Winco"
+   },
+   "estado": {
+    "es": "Excelente",
+    "ru": "Отличное"
+   },
+   "desc": {
+    "es": "Mixer de mano Winco, comprado en agosto de 2025. Estado excelente.",
+    "ru": "Погружной блендер Winco, куплен в августе 2025 года. Состояние отличное."
+   },
+   "medidas": "40×8×8",
+   "peso": 0.8,
+   "transporte": "moto",
+   "anio": 2025,
+   "probar": true
+  },
+  {
+   "id": "23",
+   "cat": "cocina",
+   "precio": 8000,
+   "status": "vendido",
+   "fotos": 1,
+   "visible": true,
+   "titulo": {
+    "es": "Mixer Kanjihome 800 W: motor, picador, batidor y vaso",
+    "ru": "Блендер Kanjihome 800 Вт: мотор, измельчитель, венчик, стакан"
+   },
+   "estado": {
+    "es": "Regular",
+    "ru": "Среднее"
+   },
+   "desc": {
+    "es": "Motor Kanjihome de 800 W con picador, batidor y vaso. No incluye el pie de mixer. Comprado en 2024, estado regular, con señales de uso.",
+    "ru": "Моторный блок Kanjihome 800 Вт с насадкой-измельчителем, венчиком и стаканом. Погружной ножки нет. Куплен в 2024 году, состояние среднее, есть следы использования."
+   },
+   "medidas": "30×20×20",
+   "peso": 1.5,
+   "transporte": "moto",
+   "anio": 2024,
+   "probar": true
+  },
+  {
+   "id": "21",
+   "cat": "herramientas",
+   "precio": 40000,
+   "status": "vendido",
+   "fotos": 1,
+   "visible": true,
+   "titulo": {
+    "es": "Taladro percutor inalámbrico Fiwaki 12 V, 2 baterías y maletín",
+    "ru": "Аккумуляторная ударная дрель Fiwaki 12 В, 2 аккумулятора, кейс"
+   },
+   "estado": {
+    "es": "Excelente",
+    "ru": "Отличное"
+   },
+   "desc": {
+    "es": "Taladro percutor atornillador de 12 V, mandril de 10 mm, 2 velocidades (0–350 / 0–1420 rpm), torque de hasta 24 Nm, 25 posiciones, reversa y función percutora. Kit completo: 2 baterías de litio de 1500 mAh, cargador, puntas, mechas y adaptadores originales y maletín. Poco uso, estado excelente.",
+    "ru": "Ударная дрель-шуруповёрт 12 В с патроном 10 мм, 2 скорости (0–350 / 0–1420 об/мин), до 24 Н·м, 25 положений регулировки, реверс и ударный режим. Полный комплект: 2 литий-ионных аккумулятора 1500 мА·ч, зарядное устройство, оригинальные биты, сверла, переходники и кейс. Почти не использовалась, состояние отличное."
+   },
+   "medidas": "35×28×10",
+   "peso": 2.5,
+   "transporte": "moto",
+   "anio": 2025,
+   "probar": true
+  },
+  {
+   "id": "13",
+   "cat": "herramientas",
+   "precio": 25000,
+   "status": "vendido",
+   "fotos": 1,
+   "visible": true,
+   "titulo": {
+    "es": "Maletín de herramientas Alpina, 126 piezas",
+    "ru": "Набор ручных инструментов Alpina, 126 предметов"
+   },
+   "estado": {
+    "es": "Muy buen estado",
+    "ru": "Хорошее"
+   },
+   "desc": {
+    "es": "Maletín de herramientas manuales Alpina, 126 piezas, completo. Varias herramientas casi sin uso, muy buen estado.",
+    "ru": "Набор ручных инструментов Alpina в кейсе, 126 предметов, всё на месте. Многими инструментами почти не пользовались, состояние хорошее."
+   },
+   "medidas": "38×30×12",
+   "peso": 6,
+   "transporte": "moto",
+   "anio": 2025
+  },
+  {
+   "id": "01",
+   "cat": "electronica",
+   "precio": 190000,
+   "status": "reservado",
+   "fotos": 2,
+   "visible": true,
+   "entrega": "2027-01",
+   "titulo": {
+    "es": "Monitor gamer Redragon Jade 27″ GM3CC27, 165 Hz",
+    "ru": "Игровой монитор Redragon Jade 27″ GM3CC27, 165 Гц"
+   },
+   "estado": {
+    "es": "Excelente",
+    "ru": "Отличное"
+   },
+   "desc": {
+    "es": "Monitor gamer Redragon Jade GM3CC27 de 27 pulgadas: Full HD 1920×1080, 165 Hz, 1 ms, panel VA, AMD FreeSync, HDMI, montaje VESA. Pantalla plana, marco fino, base en V. Estado excelente, funciona perfecto, sin ningún detalle. Comprado en 2025. Lo uso hasta la mudanza: se entrega en enero 2027, se reserva con seña.",
+    "ru": "Игровой монитор Redragon Jade GM3CC27, 27 дюймов: Full HD 1920×1080, 165 Гц, 1 мс, VA-матрица, AMD FreeSync, HDMI, крепление VESA. Плоский экран, тонкая рамка, подставка в форме V. Состояние отличное, работает без нареканий. Куплен в 2025 году. Пользуюсь до переезда: отдам в январе 2027, бронь с задатком."
+   },
+   "medidas": "62×46×20",
+   "peso": 5,
+   "transporte": "auto",
+   "anio": 2025,
+   "probar": true,
+   "usdt": 114
+  },
+  {
+   "id": "02",
+   "cat": "electronica",
+   "precio": 120000,
+   "status": "reservado",
+   "fotos": 4,
+   "visible": true,
+   "entrega": "2027-01",
+   "titulo": {
+    "es": "Monitor Samsung 24″ F24T350FH + brazo de escritorio",
+    "ru": "Монитор Samsung 24″ F24T350FH + настольный кронштейн"
+   },
+   "estado": {
+    "es": "Excelente",
+    "ru": "Отличное"
+   },
+   "desc": {
+    "es": "Monitor Samsung F24T350FH de 24 pulgadas: Full HD 1920×1080, 75 Hz, panel IPS, HDMI y VGA. Con su base original y, de regalo, un brazo de escritorio para monitor (sirve para 24″ y 27″). Estado excelente, funciona perfecto, sin ningún detalle. Lo uso hasta la mudanza: se entrega en enero 2027, se reserva con seña.",
+    "ru": "Монитор Samsung F24T350FH, 24 дюйма: Full HD 1920×1080, 75 Гц, IPS, HDMI и VGA. С родной подставкой и в подарок настольный кронштейн для монитора (подходит для 24″ и 27″). Состояние отличное, работает без нареканий. Пользуюсь до переезда: отдам в январе 2027, бронь с задатком."
+   },
+   "medidas": "54×41×18",
+   "peso": 3.5,
+   "transporte": "auto",
+   "anio": 2025,
+   "probar": true,
+   "usdt": 72
+  },
+  {
+   "id": "16",
+   "cat": "deportes",
+   "precio": 140000,
+   "status": "disponible",
+   "fotos": 3,
+   "visible": true,
+   "titulo": {
+    "es": "Bicicleta plegable Tomaselli rodado 20 + inflador y candado",
+    "ru": "Складной велосипед Tomaselli, колёса 20″ + насос и замок"
+   },
+   "estado": {
+    "es": "Con detalles de uso",
+    "ru": "Следы использования"
+   },
+   "desc": {
+    "es": "Bicicleta plegable Tomaselli rodado 20, negra, talle M, con portaequipaje y pie de apoyo. Anda bien. Tiene detalles de uso: algo de óxido en algunas partes, raspones y un puño de goma algo gastado. Incluye inflador y candado. Disponible ya.",
+    "ru": "Складной велосипед Tomaselli, колёса 20″, чёрный, размер M, с багажником и подножкой. Едет хорошо. Есть следы использования: местами ржавчина, царапины, одна резиновая ручка потёрта. В комплекте насос и замок. Можно забрать уже сейчас."
+   },
+   "medidas": "80×35×65",
+   "peso": 14,
+   "transporte": "auto",
+   "anio": 2025,
+   "probar": true,
+   "usdt": 84
+  },
+  {
+   "id": "24",
+   "cat": "electronica",
+   "precio": 90000,
+   "status": "vendido",
+   "fotos": 5,
+   "visible": true,
+   "titulo": {
+    "es": "Proyector Wanbo Mini Pro + pantalla + trípode",
+    "ru": "Проектор Wanbo Mini Pro + экран + тренога"
+   },
+   "estado": {
+    "es": "Buen estado",
+    "ru": "Хорошее"
+   },
+   "desc": {
+    "es": "Kit de 3 piezas: proyector Wanbo Mini Pro, pantalla de proyección y trípode telescópico. Según el fabricante: 720p (1280×720), 250 lúmenes ANSI, parlante de 3 W, HDMI, USB, salida de 3,5 mm, Wi-Fi y Bluetooth. Con control remoto y fuente; todo funciona.",
+    "ru": "Комплект из трёх вещей: проектор Wanbo Mini Pro, проекционный экран и телескопическая тренога. По данным производителя: 720p (1280×720), 250 ANSI-люмен, динамик 3 Вт, HDMI, USB, выход 3,5 мм, Wi-Fi и Bluetooth. С пультом и блоком питания, всё работает."
+   },
+   "medidas": "21×16×9 + 65×12×12",
+   "peso": 3,
+   "transporte": "auto",
+   "anio": 2024,
+   "probar": true
+  },
+  {
+   "id": "40",
+   "cat": "hogar",
+   "precio": 18000,
+   "status": "disponible",
+   "fotos": 2,
+   "visible": true,
+   "titulo": {
+    "es": "Colchón de espuma 200 × 80 × 8 cm",
+    "ru": "Поролоновый матрас 200 × 80 × 8 см"
+   },
+   "estado": {
+    "es": "Muy buen estado",
+    "ru": "Хорошее"
+   },
+   "desc": {
+    "es": "Colchón de espuma de una plaza, 200 × 80 cm, 8 cm de alto, con funda beige. Liviano, ideal para invitados o para el piso. Comprado en 2026.",
+    "ru": "Поролоновый матрас 200 × 80 см, толщина 8 см, в бежевом чехле. Лёгкий, подойдёт для гостей или на пол. Куплен в 2026 году."
+   },
+   "medidas": "200×80×8",
+   "peso": 3,
+   "transporte": "auto",
+   "anio": 2026,
+   "usdt": 11
+  },
+  {
+   "id": "28",
+   "cat": "hogar",
+   "precio": 70000,
+   "status": "vendido",
+   "fotos": 3,
+   "visible": true,
+   "titulo": {
+    "es": "Silla gamer Dyvan 73210, blanca",
+    "ru": "Игровое кресло Dyvan 73210, белое"
+   },
+   "estado": {
+    "es": "Regular: el cuero sintético del asiento está agrietado",
+    "ru": "Среднее: на сиденье потрескался кожзам"
+   },
+   "desc": {
+    "es": "Silla gamer / de escritorio Dyvan 73210, blanca y negra, reclinable, con apoyapiés retráctil, almohadón cervical y lumbar. Mecanismos y ruedas funcionan bien. El cuero sintético del asiento está agrietado en la parte delantera (ver fotos); respaldo y apoyabrazos en buen estado. Comprada en enero de 2026.",
+    "ru": "Игровое / офисное кресло Dyvan 73210, бело-чёрное, с откидной спинкой, выдвижной подставкой для ног, подушками под шею и поясницу. Механизмы и колёса работают. Кожзам на сиденье спереди потрескался (см. фото), спинка и подлокотники в хорошем состоянии. Куплено в январе 2026 года."
+   },
+   "medidas": "65×65×120",
+   "peso": 18,
+   "transporte": "auto",
+   "anio": 2026
+  },
+  {
+   "id": "60",
+   "cat": "hogar",
+   "precio": 25000,
+   "status": "vendido",
+   "fotos": 5,
+   "visible": true,
+   "titulo": {
+    "es": "Organizador colgante IKEA SKUBB 6 estantes + 6 cajas SKUBB",
+    "ru": "Подвесной органайзер IKEA SKUBB на 6 полок + 6 коробок SKUBB"
+   },
+   "estado": {
+    "es": "Muy buen estado",
+    "ru": "Хорошее"
+   },
+   "desc": {
+    "es": "Organizador de tela IKEA SKUBB para colgar en el placard, 6 estantes, gris oscuro, 35 × 45 × 125 cm, se cuelga del barral con abrojos. Más el juego de 6 cajas SKUBB blancas para cajones: 2 de 28 × 28 × 13, 2 de 28 × 14 × 13 y 2 de 14 × 14 × 13 cm; tienen cierre en la base y se pliegan. IKEA no vende en Argentina. Todo junto.",
+    "ru": "Тканевый органайзер IKEA SKUBB для шкафа на 6 полок, тёмно-серый, 35 × 45 × 125 см, вешается на штангу на липучках. Плюс набор из 6 белых коробок SKUBB для ящиков: 2 шт. 28 × 28 × 13, 2 шт. 28 × 14 × 13 и 2 шт. 14 × 14 × 13 см, на дне молния, складываются. В Аргентине IKEA не продаётся. Всё вместе."
+   },
+   "links": [
     {
-      "id": "bebe",
-      "es": "Bebés y niños",
-      "ru": "Детское"
+     "es": "Organizador SKUBB 6 compartimientos (IKEA Chile)",
+     "ru": "Органайзер SKUBB на 6 отделений (IKEA Чили)",
+     "u": "https://www.ikea.com/cl/es/p/skubb-organizador-con-6-compartimientos-gris-oscuro-40400001/"
     },
     {
-      "id": "electro",
-      "es": "Electrodomésticos",
-      "ru": "Бытовая техника"
-    },
-    {
-      "id": "cocina",
-      "es": "Cocina",
-      "ru": "Кухня"
-    },
-    {
-      "id": "herramientas",
-      "es": "Herramientas",
-      "ru": "Инструменты"
-    },
-    {
-      "id": "electronica",
-      "es": "Electrónica",
-      "ru": "Электроника"
-    },
-    {
-      "id": "deportes",
-      "es": "Deportes",
-      "ru": "Спорт"
-    },
-    {
-      "id": "hogar",
-      "es": "Casa",
-      "ru": "Для дома"
+     "es": "Cajas SKUBB, set de 6 (IKEA Chile)",
+     "ru": "Коробки SKUBB, набор из 6 (IKEA Чили)",
+     "u": "https://www.ikea.com/cl/es/p/skubb-cajas-set-de-6-blanco-00428549/"
     }
-  ],
-  "items": [
-    {
-      "id": "34",
-      "cat": "electro",
-      "precio": 668000,
-      "usdt": 400,
-      "status": "reservado",
-      "fotos": 9,
-      "visible": true,
-      "titulo": {
-        "es": "Heladera Whirlpool No Frost 340 L, acero inoxidable",
-        "ru": "Холодильник Whirlpool No Frost 340 л, нержавейка"
-      },
-      "estado": {
-        "es": "Excelente",
-        "ru": "Отличное"
-      },
-      "desc": {
-        "es": "Heladera Whirlpool WRM39CKDIM No Frost de 340 litros, con freezer arriba, color acero inoxidable. Mide 170 cm de alto, 62 cm de ancho y 71 cm de profundidad. Comprada nueva en enero de 2025, excelente estado. Se entrega a fines de diciembre o principios de enero, a coordinar.",
-        "ru": "Холодильник Whirlpool WRM39CKDIM No Frost на 340 литров, морозилка сверху, цвет нержавеющая сталь. Высота 170 см, ширина 62 см, глубина 71 см. Куплен новым в январе 2025 года, состояние отличное. Отдам в конце декабря или начале января, дату согласуем."
-      },
-      "transporte": "auto",
-      "anio": 2025,
-      "probar": true,
-      "lista": [
-        22,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8
-      ],
-      "rotulo": [
-        22
-      ],
-      "medidas": "62×71×170",
-      "peso": 58
-    },
-    {
-      "id": "35",
-      "cat": "electro",
-      "precio": 500000,
-      "usdt": 300,
-      "status": "reservado",
-      "fotos": 6,
-      "visible": true,
-      "titulo": {
-        "es": "Lavarropas BGH inverter 6 kg + tender, mopa y jabón de regalo",
-        "ru": "Стиральная машина BGH inverter 6 кг + сушилка, швабра и гель в подарок"
-      },
-      "estado": {
-        "es": "Excelente",
-        "ru": "Отличное"
-      },
-      "desc": {
-        "es": "Lavarropas BGH BWFI06W24AR de carga frontal, 6 kg, 1000 rpm, motor inverter, 12 programas. Comprado nuevo en enero de 2025, excelente estado. De regalo: tender plegable para la ropa, mopa con balde escurridor y jabón líquido concentrado nuevo. Se entrega a fines de diciembre o principios de enero, a coordinar.",
-        "ru": "Стиральная машина BGH BWFI06W24AR с фронтальной загрузкой, 6 кг, 1000 об/мин, инверторный мотор, 12 программ. Куплена новой в январе 2025 года, состояние отличное. В подарок складная сушилка для белья, швабра с ведром и отжимом и новый концентрированный гель для стирки. Отдам в конце декабря или начале января, дату согласуем."
-      },
-      "transporte": "auto",
-      "anio": 2025,
-      "probar": true,
-      "lista": [
-        21,
-        1,
-        2,
-        3,
-        4,
-        22
-      ],
-      "rotulo": [
-        21,
-        22
-      ]
-    },
-    {
-      "id": "37",
-      "cat": "hogar",
-      "precio": 585000,
-      "usdt": 350,
-      "status": "reservado",
-      "fotos": 6,
-      "visible": true,
-      "titulo": {
-        "es": "Cama Queen 160 × 200: colchón + sommier + ropa de cama de regalo",
-        "ru": "Кровать 160 × 200: матрас + основание + постельное в подарок"
-      },
-      "estado": {
-        "es": "Excelente",
-        "ru": "Отличное"
-      },
-      "desc": {
-        "es": "Conjunto Deseo Coral Premium Queen 160 × 200: colchón de firmeza media, no se hunde, y base de sommier en dos partes, fácil de trasladar. Excelente estado. De regalo: 2 almohadas grandes y 2 angostas con fundas de algodón; juego gris IKEA (2 fundas de almohada, funda de acolchado y 2 sábanas ajustables); ropa de cama estampada; manta fina a rayas; frazada abrigada y suave color crema, tamaño Queen, en perfecto estado; protector de colchón Queen impermeable. Se entrega a fines de diciembre o principios de enero, a coordinar.",
-        "ru": "Комплект Deseo Coral Premium Queen 160 × 200: матрас умеренной жёсткости, не проваливается, и основание из двух частей, его удобно перевозить. Состояние отличное. В подарок: 2 большие и 2 узкие подушки с хлопковыми наволочками; серый комплект IKEA (2 наволочки, пододеяльник и 2 простыни на резинке); бельё с рисунком; тонкий полосатый плед; тёплый мягкий плед молочного цвета, размер Queen, в идеальном состоянии; непромокаемый наматрасник Queen. Отдам в конце декабря или начале января, дату согласуем."
-      },
-      "medidas": "160×200",
-      "transporte": "auto",
-      "lista": [
-        8,
-        1,
-        5,
-        2,
-        3,
-        4
-      ],
-      "rotulo": [
-        8
-      ]
-    },
-    {
-      "id": "25",
-      "cat": "hogar",
-      "precio": 134000,
-      "usdt": 80,
-      "status": "disponible",
-      "fotos": 4,
-      "visible": true,
-      "titulo": {
-        "es": "Mesa plegable tipo libro con ruedas y freno",
-        "ru": "Стол-книжка складной, на колёсиках со стопором"
-      },
-      "estado": {
-        "es": "Muy buen estado, con detalles mínimos",
-        "ru": "Хорошее, мелкие следы использования"
-      },
-      "desc": {
-        "es": "Mesa plegable tipo libro Starway Home Deco, con ruedas y freno. Abierta mide 118 × 80 cm, 74 cm de alto, para 4 personas. Plegada queda de unos 20 cm de ancho y casi no ocupa lugar. Comprada nueva en junio de 2025. De regalo, cosas de cocina: tapete para amasar, molde para 12 muffins, molde de corazones, molde para ravioles, jarra, jarra de 3 L, termo, 2 frascos con tapa y prensa francesa.",
-        "ru": "Стол-книжка Starway Home Deco на колёсиках со стопором. В разложенном виде 118 × 80 см, высота 74 см, на 4 человек. В сложенном ширина около 20 см, почти не занимает места. Куплен новым в июне 2025 года. В подарок вещи для кухни: коврик для теста, форма для 12 кексов, форма «сердечки», форма для пельменей, кувшин, кувшин на 3 л, термос, 2 банки с крышками и френч-пресс."
-      },
-      "transporte": "auto",
-      "anio": 2025,
-      "lista": [
-        20,
-        21,
-        2,
-        1
-      ],
-      "rotulo": [
-        20,
-        21
-      ],
-      "medidas": "118×80×74"
-    },
-    {
-      "id": "26",
-      "cat": "hogar",
-      "precio": 117000,
-      "usdt": 70,
-      "status": "disponible",
-      "fotos": 6,
-      "visible": true,
-      "titulo": {
-        "es": "Mueble escritorio extensible con armario de 2 puertas",
-        "ru": "Раздвижной стол-тумба со шкафом на 2 дверцы"
-      },
-      "estado": {
-        "es": "Muy buen estado, con detalles mínimos",
-        "ru": "Хорошее, мелкие следы использования"
-      },
-      "desc": {
-        "es": "Mueble 2 en 1: cerrado es un armario de dos puertas con estante, abierto es un escritorio cómodo para trabajar. Cerrado mide 90 × 45 cm, 77 cm de alto. Comprado nuevo en febrero de 2025. De regalo: 4 cajas de tela IKEA de distintos tamaños, 6 organizadores con divisiones y 2 estantes metálicos.",
-        "ru": "Мебель 2 в 1: в сложенном виде тумба с двумя дверцами и полкой, в разложенном удобный рабочий стол. В сложенном виде 90 × 45 см, высота 77 см. Куплен новым в феврале 2025 года. В подарок: 4 тканевые коробки IKEA разного размера, 6 органайзеров с ячейками и 2 металлические полочки."
-      },
-      "transporte": "auto",
-      "anio": 2025,
-      "lista": [
-        20,
-        21,
-        22,
-        1,
-        3,
-        2
-      ],
-      "rotulo": [
-        20,
-        21,
-        22
-      ],
-      "medidas": "90×45×77"
-    },
-    {
-      "id": "38",
-      "cat": "hogar",
-      "precio": 75000,
-      "usdt": 45,
-      "status": "disponible",
-      "fotos": 4,
-      "visible": true,
-      "titulo": {
-        "es": "4 sillas Garden Life con almohadones de regalo",
-        "ru": "4 стула Garden Life + мягкие подушки в подарок"
-      },
-      "estado": {
-        "es": "Muy buen estado",
-        "ru": "Хорошее"
-      },
-      "desc": {
-        "es": "Cuatro sillas plásticas blancas Garden Life Allegra Master con apoyabrazos, para cocina, balcón o patio. Son apilables. A una le falta una «orejita» de plástico en el respaldo: vino así, es solo estético, y si querés se puede cortar la otra para que quede simétrica. De regalo, almohadones.",
-        "ru": "Четыре белых пластиковых стула Garden Life Allegra Master с подлокотниками, для кухни, балкона или двора. Складываются стопкой. У одного нет пластикового «ушка» на спинке: таким он пришёл в комплекте, это только внешний вид, при желании второе можно спилить для симметрии. В подарок мягкие подушки."
-      },
-      "nota": {
-        "es": "Precio por las 4",
-        "ru": "Цена за все 4"
-      },
-      "transporte": "auto",
-      "lista": [
-        20,
-        22,
-        21,
-        1
-      ],
-      "rotulo": [
-        20,
-        22,
-        21
-      ]
-    },
-    {
-      "id": "65",
-      "cat": "hogar",
-      "precio": 42000,
-      "usdt": 25,
-      "status": "disponible",
-      "fotos": 6,
-      "visible": true,
-      "titulo": {
-        "es": "2 organizadores negros con ruedas: de 5 y 3 estantes",
-        "ru": "2 этажерки с колёсиками: на 5 полок и на 3 полки"
-      },
-      "estado": {
-        "es": "Muy buen estado",
-        "ru": "Хорошее"
-      },
-      "desc": {
-        "es": "Dos organizadores plásticos negros con manijas, para cocina, baño o lavadero.\n\n• Grande, 5 estantes: 15 USDT. Mide 34 cm de largo, 26 cm de ancho y 126 cm de alto.\n• Chico, 3 estantes: 10 USDT. Mide 34 cm de largo, 24 cm de ancho y 65 cm de alto.\n\nCada uno viene con patas para apoyar en el piso y con 4 ruedas para atornillar. Se pueden llevar juntos o por separado.",
-        "ru": "Две чёрные пластиковые этажерки с ручками, для кухни, ванной или прачечной.\n\n• Большая, 5 полок: 15 USDT. Длина 34 см, ширина 26 см, высота 126 см.\n• Маленькая, 3 полки: 10 USDT. Длина 34 см, ширина 24 см, высота 65 см.\n\nУ каждой есть ножки, чтобы ставить на пол, и 4 колёсика, их можно прикрутить. Можно взять обе или одну."
-      },
-      "medidas": "34×26×126 + 34×24×65",
-      "nuevo_fecha": "2026-12",
-      "transporte": "auto",
-      "lista": [
-        24,
-        22,
-        4,
-        5,
-        21,
-        23
-      ],
-      "rotulo": [
-        21,
-        22,
-        23,
-        24
-      ],
-      "nota": {
-        "es": "Los dos. Por separado: grande 15 USDT, chico 10 USDT",
-        "ru": "За обе. По отдельности: большая 15 USDT, маленькая 10 USDT"
-      }
-    },
-    {
-      "id": "67",
-      "cat": "hogar",
-      "precio": 17000,
-      "usdt": 10,
-      "status": "disponible",
-      "fotos": 5,
-      "visible": true,
-      "titulo": {
-        "es": "Mesita plegable para cama, desayuno y notebook",
-        "ru": "Столик для кровати складной, для завтрака и ноутбука"
-      },
-      "estado": {
-        "es": "Buen estado",
-        "ru": "Хорошее"
-      },
-      "desc": {
-        "es": "Mesita bandeja para usar en la cama, el sillón o el piso: para desayunar, trabajar con la notebook o leer. Mide 60 cm de largo, 40 cm de ancho y 25 cm de alto. Tiene ranura para apoyar la tablet o el celular, portavasos y patas plegables. Color blanco símil madera. Buen estado. De regalo: bolso Targus para notebook, con correa para el hombro.",
-        "ru": "Столик-поднос для кровати, дивана или пола: позавтракать, поработать за ноутбуком или почитать. Длина 60 см, ширина 40 см, высота 25 см. Есть прорезь-подставка для планшета или телефона, подстаканник, ножки складываются. Цвет белый под дерево. Состояние хорошее. В подарок: сумка Targus для ноутбука с плечевым ремнём."
-      },
-      "medidas": "60×40×25",
-      "nuevo_fecha": "2026-12",
-      "transporte": "moto",
-      "lista": [
-        20,
-        21,
-        22,
-        1,
-        2
-      ],
-      "rotulo": [
-        20,
-        21,
-        22
-      ]
-    },
-    {
-      "id": "27",
-      "cat": "cocina",
-      "precio": 117000,
-      "usdt": 70,
-      "status": "reservado",
-      "fotos": 4,
-      "visible": true,
-      "titulo": {
-        "es": "Microondas Vitta 23 L digital + tapa antisalpicaduras",
-        "ru": "Микроволновка Vitta 23 л + крышка от брызг в подарок"
-      },
-      "estado": {
-        "es": "Excelente",
-        "ru": "Отличное"
-      },
-      "desc": {
-        "es": "Microondas Vitta VIT-MW2XLX001 de 23 litros, blanco, con panel digital. Comprado nuevo en enero de 2025, excelente estado. De regalo, tapa antisalpicaduras.",
-        "ru": "Микроволновка Vitta VIT-MW2XLX001 на 23 литра, белая, с цифровой панелью. Куплена новой в январе 2025 года, состояние отличное. В подарок крышка от брызг."
-      },
-      "transporte": "auto",
-      "anio": 2025,
-      "probar": true,
-      "lista": [
-        20,
-        1,
-        2,
-        3
-      ],
-      "rotulo": [
-        20
-      ]
-    },
-    {
-      "id": "29",
-      "cat": "cocina",
-      "precio": 42000,
-      "usdt": 25,
-      "status": "reservado",
-      "fotos": 2,
-      "visible": true,
-      "titulo": {
-        "es": "Pava eléctrica Unnic 1,7 L táctil con control de temperatura",
-        "ru": "Электрочайник Unnic 1,7 л, сенсорный, с выбором температуры"
-      },
-      "estado": {
-        "es": "Muy buen estado",
-        "ru": "Хорошее"
-      },
-      "desc": {
-        "es": "Pava eléctrica Unnic de 1,7 litros con panel táctil, pantalla y control de temperatura, ideal para el mate. Comprada nueva en enero de 2026.",
-        "ru": "Электрочайник Unnic на 1,7 литра с сенсорным управлением, дисплеем и выбором температуры. Куплен новым в январе 2026 года."
-      },
-      "transporte": "moto",
-      "anio": 2026,
-      "probar": true,
-      "lista": [
-        20,
-        1
-      ],
-      "rotulo": [
-        20
-      ]
-    },
-    {
-      "id": "32",
-      "cat": "cocina",
-      "precio": 75000,
-      "usdt": 45,
-      "status": "reservado",
-      "fotos": 5,
-      "visible": true,
-      "titulo": {
-        "es": "Ollas y sartén + set IKEA, balanza y rallador de regalo",
-        "ru": "Кастрюли и сковорода + набор IKEA, весы и тёрка в подарок"
-      },
-      "estado": {
-        "es": "Buen estado",
-        "ru": "Хорошее"
-      },
-      "desc": {
-        "es": "Todo junto, 5 piezas. Medidas de diámetro:\n\n• Olla grande con tapa de vidrio: 26 cm\n• Olla gris Hudson con tapa de vidrio: 24 cm\n• Olla Bellagio con tapa de vidrio: 20 cm\n• Jarro Hudson con tapa de vidrio: 18 cm\n• Sartén: 24 cm\n\nDe regalo:\n• Set gris IKEA de 5 utensilios: espátula, cucharón, cuchara, cuchara para pasta y pinza\n• Balanza digital de cocina SF-400: hasta 10 kg, precisión 1 g\n• Rallador manual a manivela con 3 tambores intercambiables",
-        "ru": "Всё вместе, 5 предметов. Размеры — диаметр:\n\n• Большая кастрюля со стеклянной крышкой: 26 см\n• Серая кастрюля Hudson со стеклянной крышкой: 24 см\n• Кастрюля Bellagio со стеклянной крышкой: 20 см\n• Ковш Hudson со стеклянной крышкой: 18 см\n• Сковорода: 24 см\n\nВ подарок:\n• Серый набор IKEA из 5 предметов: лопатка, половник, ложка, ложка для пасты и щипцы\n• Электронные кухонные весы SF-400: до 10 кг, точность 1 г\n• Ручная барабанная тёрка с 3 сменными барабанами"
-      },
-      "nota": {
-        "es": "Precio por todo",
-        "ru": "Цена за всё"
-      },
-      "transporte": "auto",
-      "lista": [
-        25,
-        21,
-        23,
-        26,
-        1
-      ],
-      "rotulo": [
-        21,
-        23,
-        25,
-        26
-      ]
-    },
-    {
-      "id": "03",
-      "cat": "electro",
-      "precio": 300000,
-      "status": "reservado",
-      "fotos": 8,
-      "visible": true,
-      "titulo": {
-        "es": "Lavavajillas Philco + vajilla y cubiertos IKEA de regalo",
-        "ru": "Посудомойка Philco + посуда и приборы IKEA в подарок"
-      },
-      "estado": {
-        "es": "Excelente",
-        "ru": "Отличное"
-      },
-      "desc": {
-        "es": "Lavavajillas compacto negro Philco PHLJ05N de 5 cubiertos, 6 programas, 220 V. Medidas según ficha: 55 × 34,5 × 50 cm. Comprado en abril de 2026, estado excelente. Se puede conectar a la canilla o usar con el recipiente plegable para agua, que va incluido (en la foto), así que es cómodo ponerlo en cualquier cocina. La manguera de desagüe mide unos 2 metros: si no hay dónde conectarla al desagüe, se apoya en la bacha.\n\nDe regalo: platos, bols y 4 tazas con escurridor negro; cubiertos IKEA (tenedores, cucharas y cuchillos); 3 cuchillos de cocina IKEA; palo de amasar, batidor, colador, tijera y pisapapas; pastillas para lavavajillas. Lo de IKEA es de buena calidad y en Argentina no se vende.",
-        "ru": "Чёрная компактная посудомойка Philco PHLJ05N на 5 комплектов, 6 программ, 220 В. Габариты по карточке: 55 × 34,5 × 50 см. Куплена в апреле 2026 года, состояние отличное. Её можно подключить к крану или использовать со складной ёмкостью для воды, она идёт в комплекте (на фото), поэтому её удобно поставить на любой кухне. Сливной шланг около 2 метров: если подключиться к канализации негде, его можно просто направить в раковину.\n\nВ подарок: тарелки, миски и 4 кружки вместе с чёрной сушилкой для посуды; столовые приборы IKEA (вилки, ложки, ножи); 3 кухонных ножа IKEA; скалка, венчик, сито, ножницы и толкушка; таблетки для посудомойки. Всё икеевское хорошего качества, в Аргентине IKEA не продаётся."
-      },
-      "medidas": "55×35×50",
-      "peso": 17,
-      "transporte": "auto",
-      "anio": 2026,
-      "probar": true,
-      "usdt": 180,
-      "lista": [
-        20,
-        8,
-        6,
-        7,
-        5,
-        1,
-        2,
-        3
-      ],
-      "rotulo": [
-        20,
-        8
-      ]
-    },
-    {
-      "id": "05",
-      "cat": "bebe",
-      "precio": 149000,
-      "status": "vendido",
-      "fotos": 15,
-      "visible": true,
-      "titulo": {
-        "es": "Cochecito Carestino London 3 en 1 + hamaca de regalo",
-        "ru": "Коляска Carestino London 3 в 1 + гамак в подарок"
-      },
-      "estado": {
-        "es": "Buen estado",
-        "ru": "Хорошее"
-      },
-      "desc": {
-        "es": "Cochecito Carestino London 3 en 1: asiento, moisés y huevito, las tres partes completas. Incluye cobertor de lluvia. Buen estado: tiene señales de uso, nada que afecte su funcionamiento. De regalo: hamaca colgante de tela para bebé, con barra de madera y cadena para colgar (últimas fotos).",
-        "ru": "Коляска 3 в 1 Carestino London: прогулочный блок, люлька и автокресло-переноска, все три части на месте. В комплекте дождевик. Состояние хорошее: есть следы использования, на работу ничего не влияет. В подарок подвесной тканевый гамак для малыша с деревянной перекладиной и цепью для подвеса (последние фото)."
-      },
-      "medidas": "85×50×40 + 85×40×25 + 70×45×60",
-      "peso": 20,
-      "transporte": "auto",
-      "anio": 2024,
-      "usdt": 90
-    },
-    {
-      "id": "22",
-      "cat": "bebe",
-      "precio": 55000,
-      "status": "vendido",
-      "fotos": 6,
-      "visible": true,
-      "titulo": {
-        "es": "Set de psicomotricidad: escalera + rampa + tren y juguetes de regalo",
-        "ru": "Мягкие модули: лесенка + горка + паровозик и игрушки в подарок"
-      },
-      "estado": {
-        "es": "Muy buen estado",
-        "ru": "Хорошее"
-      },
-      "desc": {
-        "es": "Set de dos módulos blandos de goma espuma: escalera de tres escalones (rosa terracota) y rampa (superficie turquesa, laterales beige). Muy buen estado. De regalo, juguetes: tren de arrastre con vagón encastre y bloques (últimas fotos), bowling de plástico, libros infantiles, cubo Rubik, tubos sensoriales extensibles y varios juguetes chicos.",
-        "ru": "Набор из двух мягких модулей: трёхступенчатая лесенка (терракотово-розовая) и наклонная горка (бирюзовый верх, бежевые боковины). Состояние хорошее. В подарок игрушки: паровозик с вагоном-сортером и фигурками (последние фото), пластиковый боулинг, детские книжки, кубик Рубика, растягивающиеся трубки-поп-тьюбы и разные мелкие игрушки."
-      },
-      "medidas": "60×60×30 + 60×55×30",
-      "transporte": "auto",
-      "anio": 2026,
-      "usdt": 33
-    },
-    {
-      "id": "57",
-      "cat": "bebe",
-      "precio": 25000,
-      "status": "disponible",
-      "fotos": 4,
-      "visible": false,
-      "titulo": {
-        "es": "3 mamaderas Dr. Brown's Options+ 270 ml, nuevas",
-        "ru": "3 новые бутылочки Dr. Brown's Options+ 270 мл"
-      },
-      "estado": {
-        "es": "Nuevo",
-        "ru": "Новое"
-      },
-      "nota": {
-        "es": "Precio por las tres",
-        "ru": "Цена за все три"
-      },
-      "desc": {
-        "es": "Mamaderas para bebés desde recién nacidos. El sistema de ventilación verde evita que el bebé trague aire: según el fabricante, reduce los cólicos, los gases y el reflujo. También se pueden usar sin él.\n\nEl set incluye:\n• 3 mamaderas Dr. Brown's Natural Flow Options+ de 270 ml, boca ancha, nuevas y sin uso, con tetina nivel 1 (0m+)\n• 1 tetina de repuesto nivel 1 (0m+) y 1 nivel 2 (3m+)\n• Cepillo para limpiar el sistema de ventilación\n• Caja original\n\nSin BPA. En la caja se ven 5 mamaderas, pero se venden solo las 3 grandes de 270 ml.",
-        "ru": "Бутылочки для малышей с рождения. Зелёный клапан не даёт малышу заглатывать воздух: по данным производителя, меньше колик, газов и срыгиваний. Можно пользоваться и без него.\n\nВ комплекте:\n• 3 бутылочки Dr. Brown's Natural Flow Options+ по 270 мл с широким горлом, новые, с сосками уровня 1 (0+ мес.)\n• запасные соски: уровень 1 (0+ мес.) и уровень 2 (3+ мес.), по одной\n• ёршик для чистки клапана\n• оригинальная коробка\n\nБез BPA. На коробке нарисовано 5 бутылочек, но продаются только 3 большие по 270 мл."
-      },
-      "medidas": "25×20×12",
-      "peso": 0.6,
-      "transporte": "moto",
-      "anio": 2025,
-      "usdt": 15,
-      "lista": [
-        20,
-        1,
-        2,
-        3
-      ],
-      "rotulo": [
-        20
-      ]
-    },
-    {
-      "id": "12",
-      "cat": "bebe",
-      "precio": 40000,
-      "status": "vendido",
-      "fotos": 3,
-      "visible": true,
-      "titulo": {
-        "es": "Silla de comer Mega Baby Roma, plegable y reclinable",
-        "ru": "Складной стульчик для кормления Mega Baby Roma"
-      },
-      "estado": {
-        "es": "Buen estado",
-        "ru": "Хорошее"
-      },
-      "desc": {
-        "es": "Silla de comer plegable, con altura regulable y respaldo reclinable. Buen estado, con señales de uso.",
-        "ru": "Складной стульчик для кормления: регулируемая высота, откидная спинка. Состояние хорошее, есть следы использования."
-      },
-      "medidas": "85×50×30",
-      "peso": 8,
-      "transporte": "auto",
-      "anio": 2025
-    },
-    {
-      "id": "18",
-      "cat": "bebe",
-      "precio": 25000,
-      "status": "vendido",
-      "fotos": 5,
-      "visible": true,
-      "titulo": {
-        "es": "Bañera plegable Carestino + pizarra mágica de regalo",
-        "ru": "Складная ванночка Carestino + магнитная доска в подарок"
-      },
-      "estado": {
-        "es": "Con detalles de uso",
-        "ru": "Следы использования"
-      },
-      "desc": {
-        "es": "Bañera plegable Carestino, versión anterior, similar a la actual Bañera Plegable con Soporte Aguamarina. Tiene señales de uso que no afectan su funcionamiento. De regalo: pizarra mágica magnética (ranita).",
-        "ru": "Складная детская ванночка Carestino предыдущей модели, похожа на нынешнюю Bañera Plegable con Soporte Aguamarina. Есть следы использования, на функциональность не влияют. В подарок магнитная доска для рисования «Лягушка»."
-      },
-      "medidas": "80×50×15",
-      "peso": 3,
-      "transporte": "auto",
-      "anio": 2024,
-      "usdt": 15
-    },
-    {
-      "id": "10",
-      "cat": "bebe",
-      "precio": 15000,
-      "status": "vendido",
-      "fotos": 2,
-      "visible": true,
-      "titulo": {
-        "es": "Pelela Love 3 en 1 rosa con reductor y banquito",
-        "ru": "Розовый горшок Love 3 в 1 с накладкой и ступенькой"
-      },
-      "estado": {
-        "es": "Casi sin uso",
-        "ru": "Почти не использовался"
-      },
-      "desc": {
-        "es": "Pelela, reductor de inodoro y banquito; depósito desmontable. Casi sin uso, muy buen estado.",
-        "ru": "Горшок, накладка на унитаз и подставка-ступенька, съёмный контейнер. Почти не использовался, состояние хорошее."
-      },
-      "medidas": "35×30×30",
-      "peso": 1.2,
-      "transporte": "moto",
-      "anio": 2026
-    },
-    {
-      "id": "ropa",
-      "cat": "bebe",
-      "precio": 18000,
-      "status": "disponible",
-      "fotos": 6,
-      "visible": false,
-      "titulo": {
-        "es": "Lote ropa de bebé talle 74 / 9 meses: 3 enteritos + zapatitos",
-        "ru": "Лот детской одежды, размер 74 / 9 мес.: 3 комбинезона + пинетки"
-      },
-      "estado": {
-        "es": "Buen estado",
-        "ru": "Хорошее"
-      },
-      "nota": {
-        "es": "Precio por todo el lote",
-        "ru": "Цена за весь лот"
-      },
-      "desc": {
-        "es": "Lote de ropa de bebé, todo en buen estado: enterito térmico, talle aproximado 74; enterito Carter's, la etiqueta dice 9 meses pero es chico (en nuestro caso se usó aproximadamente desde los 5 meses); pijama enterito térmico H&M con conejito, talle 74, con pies antideslizantes; zapatitos tipo media, plantilla de 12,5 cm. Precio por el lote completo. Si te interesa alguna prenda suelta, consultame.",
-        "ru": "Лот детской одежды, всё в хорошем состоянии: тёплый комбинезон, размер примерно 74; комбинезон Carter's, на бирке 9 месяцев, но маломерит (мы носили примерно с 5 месяцев); тёплая пижама-комбинезон H&M с зайчиком, размер 74, с нескользящими стопами; пинетки-носочки, стелька 12,5 см. Цена за весь лот. Если интересует отдельная вещь, напишите."
-      },
-      "medidas": "30×25×15",
-      "peso": 1,
-      "transporte": "moto",
-      "usdt": 11
-    },
-    {
-      "id": "15",
-      "cat": "bebe",
-      "precio": 60000,
-      "status": "vendido",
-      "fotos": 5,
-      "visible": true,
-      "titulo": {
-        "es": "Corralito 150 × 150 cm + juguetes y alfombra de regalo",
-        "ru": "Манеж 150 × 150 см + игрушки и коврик в подарок"
-      },
-      "estado": {
-        "es": "Con detalles de uso",
-        "ru": "Следы использования"
-      },
-      "desc": {
-        "es": "Corralito Genialoso de 150 × 150 × 55 cm, MDF de 9 mm, 8 paneles, sin pintar y con bordes redondeados. Tiene marcas y señales de uso, cumple perfectamente su función. De regalo, una alfombra de juego de aprox. 180 × 120 cm y juguetes: casita encastre, pirámide de aros, carrito de supermercado infantil, peluches, juguetes de tela con sonido y mordillos.",
-        "ru": "Манеж-ограждение Genialoso 150 × 150 × 55 см из МДФ толщиной 9 мм, 8 секций, неокрашенный, со скруглёнными краями. Есть потёртости и следы использования, свою функцию выполняет полностью. В подарок игровой коврик примерно 180 × 120 см и игрушки: домик-сортер, пирамидка, детская тележка для покупок, мягкие игрушки, шуршалки и грызунки."
-      },
-      "medidas": "150×55×10",
-      "peso": 15,
-      "transporte": "auto",
-      "anio": 2025
-    },
-    {
-      "id": "17",
-      "cat": "bebe",
-      "precio": 18000,
-      "status": "vendido",
-      "fotos": 1,
-      "visible": true,
-      "titulo": {
-        "es": "Colchón de cuna 97 × 65 cm + 2 sábanas IKEA",
-        "ru": "Детский матрас 97 × 65 см + 2 простыни IKEA"
-      },
-      "estado": {
-        "es": "Buen estado",
-        "ru": "Хорошее"
-      },
-      "desc": {
-        "es": "Colchón infantil de 97 × 65 cm. Buen estado. De regalo, 2 sábanas de algodón IKEA.",
-        "ru": "Детский матрас 97 × 65 см. Состояние хорошее. В подарок 2 хлопковые простыни IKEA."
-      },
-      "medidas": "97×65×10",
-      "peso": 3,
-      "transporte": "auto",
-      "anio": 2025
-    },
-    {
-      "id": "42",
-      "cat": "bebe",
-      "precio": 25000,
-      "status": "vendido",
-      "fotos": 3,
-      "visible": true,
-      "titulo": {
-        "es": "Hamaca colgante de tela para bebé",
-        "ru": "Подвесной тканевый гамак для малыша"
-      },
-      "estado": {
-        "es": "Muy buen estado",
-        "ru": "Хорошее"
-      },
-      "desc": {
-        "es": "Hamaca colgante de tela para bebé, con barra de madera y cadena para colgar (ver fotos). Tela limpia, estructura firme. Muy buen estado.",
-        "ru": "Подвесной тканевый гамак для малыша с деревянной перекладиной и цепью для подвеса (см. фото). Ткань чистая, конструкция крепкая. Состояние хорошее."
-      },
-      "medidas": "30×20×10",
-      "peso": 1.5,
-      "transporte": "moto",
-      "usdt": 15
-    },
-    {
-      "id": "63",
-      "cat": "bebe",
-      "precio": 8000,
-      "status": "vendido",
-      "fotos": 2,
-      "visible": true,
-      "titulo": {
-        "es": "Tren de arrastre con vagón encastre y bloques",
-        "ru": "Паровозик с вагоном-сортером и фигурками"
-      },
-      "estado": {
-        "es": "Buen estado",
-        "ru": "Хорошее"
-      },
-      "desc": {
-        "es": "Locomotora celeste con vagón encastre: la tapa amarilla tiene huecos de formas y adentro vienen los bloques (cubos, cilindros, triángulos, hexágonos). Se engancha y se arrastra. Buen estado, con señales de uso.",
-        "ru": "Голубой паровозик с вагоном-сортером: на жёлтой крышке отверстия разной формы, внутри фигурки (кубики, цилиндры, треугольники, шестигранники). Вагон цепляется, паровозик можно катать. Состояние хорошее, есть следы использования."
-      },
-      "transporte": "moto",
-      "usdt": 5
-    },
-    {
-      "id": "64",
-      "cat": "bebe",
-      "precio": 8000,
-      "status": "vendido",
-      "fotos": 2,
-      "visible": true,
-      "titulo": {
-        "es": "Pizarra mágica magnética de colores con lápiz (ranita)",
-        "ru": "Магнитная доска для рисования «Лягушка» с цветными линиями и стилусом"
-      },
-      "estado": {
-        "es": "Buen estado",
-        "ru": "Хорошее"
-      },
-      "desc": {
-        "es": "Pizarra magnética en forma de ranita: se dibuja con el lápiz atado y se borra con la barra deslizante de abajo. El trazo sale en colores. Funciona perfecto.",
-        "ru": "Магнитная доска в форме лягушки: рисуют стилусом на шнурке, стирают сдвижной планкой внизу. Линии получаются цветными. Работает отлично."
-      },
-      "transporte": "moto",
-      "usdt": 5
-    },
-    {
-      "id": "07",
-      "video": true,
-      "cat": "electro",
-      "precio": 290000,
-      "status": "vendido",
-      "fotos": 2,
-      "visible": true,
-      "titulo": {
-        "es": "Robot aspiradora Xiaomi Robot Vacuum S20+ con base",
-        "ru": "Робот-пылесос Xiaomi Robot Vacuum S20+ с базой"
-      },
-      "estado": {
-        "es": "Muy buen estado",
-        "ru": "Хорошее"
-      },
-      "desc": {
-        "es": "Robot aspiradora Xiaomi Robot Vacuum S20+ con base. La batería rinde bien, cepillos y filtro sin desgaste. De regalo, dos paños de repuesto nuevos para el trapeado. Muy buen estado.",
-        "ru": "Робот-пылесос Xiaomi Robot Vacuum S20+ с базой. Аккумулятор держит хорошо, щётки и фильтр не изношены. В подарок две новые запасные салфетки для мытья пола. Состояние хорошее."
-      },
-      "medidas": "35×35×10 + 40×35×40",
-      "peso": 9,
-      "transporte": "auto",
-      "anio": 2025,
-      "probar": true
-    },
-    {
-      "id": "04",
-      "cat": "electro",
-      "precio": 270000,
-      "status": "vendido",
-      "fotos": 2,
-      "visible": true,
-      "titulo": {
-        "es": "Deshumidificador Nappo NVD-298, 20 L/día",
-        "ru": "Осушитель воздуха Nappo NVD-298, 20 л/сутки"
-      },
-      "estado": {
-        "es": "Excelente",
-        "ru": "Отличное"
-      },
-      "desc": {
-        "es": "Deshumidificador blanco de 20 L/día, 350 W, depósito de 3 L y drenaje continuo. Superficie recomendada de hasta 55 m² (según el fabricante). Comprado en marzo de 2026, estado excelente.",
-        "ru": "Белый осушитель воздуха 20 л/сутки, 350 Вт, бак 3 л, возможен непрерывный слив воды. Рекомендуемая площадь до 55 м² (данные производителя). Куплен в марте 2026 года, состояние отличное."
-      },
-      "medidas": "35×27×55",
-      "peso": 12,
-      "transporte": "auto",
-      "anio": 2026,
-      "probar": true
-    },
-    {
-      "id": "11",
-      "cat": "electro",
-      "precio": 50000,
-      "status": "vendido",
-      "fotos": 3,
-      "visible": true,
-      "titulo": {
-        "es": "Máquina de coser portátil Smart Tech, 39 puntadas",
-        "ru": "Портативная швейная машинка Smart Tech, 39 строчек"
-      },
-      "estado": {
-        "es": "Excelente",
-        "ru": "Отличное"
-      },
-      "desc": {
-        "es": "Máquina de coser portátil Smart Tech FHSM-638 ST de 39 puntadas, con pedal y mesa de extensión. Comprada en febrero de 2026, estado excelente.",
-        "ru": "Портативная швейная машинка Smart Tech FHSM-638 ST, 39 видов строчек, с педалью и расширительным столиком. Куплена в феврале 2026 года, состояние отличное."
-      },
-      "medidas": "40×20×32",
-      "peso": 3.5,
-      "transporte": "moto",
-      "anio": 2026,
-      "probar": true
-    },
-    {
-      "id": "14",
-      "cat": "electro",
-      "precio": 40000,
-      "status": "vendido",
-      "fotos": 3,
-      "visible": true,
-      "titulo": {
-        "es": "Ventilador Delhi 3 en 1: de pie, turbo y pared",
-        "ru": "Вентилятор Delhi 3 в 1: напольный, турбо и настенный"
-      },
-      "estado": {
-        "es": "Muy buen estado",
-        "ru": "Хорошее"
-      },
-      "desc": {
-        "es": "Tres modos: de pie, turbo y de pared. Motor de 95 W, 3 velocidades, altura máxima de 1,70 m, altura regulable y modo oscilante. Muy buen estado.",
-        "ru": "Три варианта установки: на стойке, низкий «турбо» и настенный. Мотор 95 Вт, 3 скорости, высота до 1,70 м, регулировка высоты, поворотный режим. Состояние хорошее."
-      },
-      "medidas": "50×50×20 + 50×30×15",
-      "peso": 5,
-      "transporte": "auto",
-      "anio": 2025,
-      "probar": true
-    },
-    {
-      "id": "20",
-      "cat": "electro",
-      "precio": 10000,
-      "status": "disponible",
-      "fotos": 1,
-      "visible": true,
-      "titulo": {
-        "es": "Caloventor Dinax 2000 W",
-        "ru": "Тепловентилятор Dinax 2000 Вт"
-      },
-      "estado": {
-        "es": "Muy buen estado",
-        "ru": "Хорошее"
-      },
-      "desc": {
-        "es": "Caloventor eléctrico para calefaccionar ambientes, aprox. 2000 W. Muy buen estado, funciona.",
-        "ru": "Электрический тепловентилятор для обогрева комнаты, около 2000 Вт. Состояние хорошее, работает."
-      },
-      "medidas": "25×20×25",
-      "peso": 1.5,
-      "transporte": "moto",
-      "anio": 2024,
-      "probar": true,
-      "usdt": 6
-    },
-    {
-      "id": "33",
-      "cat": "electro",
-      "precio": 25000,
-      "status": "vendido",
-      "fotos": 1,
-      "visible": true,
-      "titulo": {
-        "es": "Plancha a vapor Ultracomb PL-4180, 2250 W",
-        "ru": "Паровой утюг Ultracomb PL-4180, 2250 Вт"
-      },
-      "estado": {
-        "es": "Muy buen estado",
-        "ru": "Хорошее"
-      },
-      "desc": {
-        "es": "Plancha a vapor Ultracomb PL-4180 de 2250 W, negra. Muy buen estado, funciona.",
-        "ru": "Паровой утюг Ultracomb PL-4180, 2250 Вт, чёрный. Состояние хорошее, работает."
-      },
-      "medidas": "30×13×15",
-      "peso": 1.2,
-      "transporte": "moto",
-      "anio": 2024,
-      "probar": true
-    },
-    {
-      "id": "09",
-      "cat": "cocina",
-      "precio": 40000,
-      "status": "vendido",
-      "fotos": 2,
-      "visible": true,
-      "titulo": {
-        "es": "Picadora de carne eléctrica Turboblender 1000 W",
-        "ru": "Электрическая мясорубка Turboblender 1000 Вт"
-      },
-      "estado": {
-        "es": "Regular",
-        "ru": "Среднее"
-      },
-      "desc": {
-        "es": "Picadora de carne eléctrica Turboblender TB-PM1000 de 1000 W. Estado regular.",
-        "ru": "Электрическая мясорубка Turboblender TB-PM1000, 1000 Вт. Состояние среднее."
-      },
-      "medidas": "35×20×30",
-      "peso": 3.5,
-      "transporte": "moto",
-      "anio": 2026,
-      "probar": true
-    },
-    {
-      "id": "08",
-      "cat": "cocina",
-      "precio": 22000,
-      "status": "vendido",
-      "fotos": 1,
-      "visible": true,
-      "titulo": {
-        "es": "Procesadora / picadora Sansei 400 W",
-        "ru": "Электрический измельчитель Sansei 400 Вт"
-      },
-      "estado": {
-        "es": "Excelente",
-        "ru": "Отличное"
-      },
-      "desc": {
-        "es": "Procesadora / picadora eléctrica Sansei de 400 W, cuchilla de acero inoxidable. Comprada en agosto de 2026, estado excelente.",
-        "ru": "Электрический измельчитель продуктов Sansei 400 Вт, нож из нержавеющей стали. Куплен в августе 2026 года, состояние отличное."
-      },
-      "medidas": "20×12×25",
-      "peso": 1,
-      "transporte": "moto",
-      "anio": 2026,
-      "probar": true,
-      "usdt": 14
-    },
-    {
-      "id": "19",
-      "cat": "cocina",
-      "precio": 20000,
-      "status": "vendido",
-      "fotos": 1,
-      "visible": true,
-      "titulo": {
-        "es": "Mixer de mano Winco",
-        "ru": "Погружной блендер Winco"
-      },
-      "estado": {
-        "es": "Excelente",
-        "ru": "Отличное"
-      },
-      "desc": {
-        "es": "Mixer de mano Winco, comprado en agosto de 2025. Estado excelente.",
-        "ru": "Погружной блендер Winco, куплен в августе 2025 года. Состояние отличное."
-      },
-      "medidas": "40×8×8",
-      "peso": 0.8,
-      "transporte": "moto",
-      "anio": 2025,
-      "probar": true
-    },
-    {
-      "id": "23",
-      "cat": "cocina",
-      "precio": 8000,
-      "status": "vendido",
-      "fotos": 1,
-      "visible": true,
-      "titulo": {
-        "es": "Mixer Kanjihome 800 W: motor, picador, batidor y vaso",
-        "ru": "Блендер Kanjihome 800 Вт: мотор, измельчитель, венчик, стакан"
-      },
-      "estado": {
-        "es": "Regular",
-        "ru": "Среднее"
-      },
-      "desc": {
-        "es": "Motor Kanjihome de 800 W con picador, batidor y vaso. No incluye el pie de mixer. Comprado en 2024, estado regular, con señales de uso.",
-        "ru": "Моторный блок Kanjihome 800 Вт с насадкой-измельчителем, венчиком и стаканом. Погружной ножки нет. Куплен в 2024 году, состояние среднее, есть следы использования."
-      },
-      "medidas": "30×20×20",
-      "peso": 1.5,
-      "transporte": "moto",
-      "anio": 2024,
-      "probar": true
-    },
-    {
-      "id": "21",
-      "cat": "herramientas",
-      "precio": 40000,
-      "status": "vendido",
-      "fotos": 1,
-      "visible": true,
-      "titulo": {
-        "es": "Taladro percutor inalámbrico Fiwaki 12 V, 2 baterías y maletín",
-        "ru": "Аккумуляторная ударная дрель Fiwaki 12 В, 2 аккумулятора, кейс"
-      },
-      "estado": {
-        "es": "Excelente",
-        "ru": "Отличное"
-      },
-      "desc": {
-        "es": "Taladro percutor atornillador de 12 V, mandril de 10 mm, 2 velocidades (0–350 / 0–1420 rpm), torque de hasta 24 Nm, 25 posiciones, reversa y función percutora. Kit completo: 2 baterías de litio de 1500 mAh, cargador, puntas, mechas y adaptadores originales y maletín. Poco uso, estado excelente.",
-        "ru": "Ударная дрель-шуруповёрт 12 В с патроном 10 мм, 2 скорости (0–350 / 0–1420 об/мин), до 24 Н·м, 25 положений регулировки, реверс и ударный режим. Полный комплект: 2 литий-ионных аккумулятора 1500 мА·ч, зарядное устройство, оригинальные биты, сверла, переходники и кейс. Почти не использовалась, состояние отличное."
-      },
-      "medidas": "35×28×10",
-      "peso": 2.5,
-      "transporte": "moto",
-      "anio": 2025,
-      "probar": true
-    },
-    {
-      "id": "13",
-      "cat": "herramientas",
-      "precio": 25000,
-      "status": "vendido",
-      "fotos": 1,
-      "visible": true,
-      "titulo": {
-        "es": "Maletín de herramientas Alpina, 126 piezas",
-        "ru": "Набор ручных инструментов Alpina, 126 предметов"
-      },
-      "estado": {
-        "es": "Muy buen estado",
-        "ru": "Хорошее"
-      },
-      "desc": {
-        "es": "Maletín de herramientas manuales Alpina, 126 piezas, completo. Varias herramientas casi sin uso, muy buen estado.",
-        "ru": "Набор ручных инструментов Alpina в кейсе, 126 предметов, всё на месте. Многими инструментами почти не пользовались, состояние хорошее."
-      },
-      "medidas": "38×30×12",
-      "peso": 6,
-      "transporte": "moto",
-      "anio": 2025
-    },
-    {
-      "id": "01",
-      "cat": "electronica",
-      "precio": 190000,
-      "status": "reservado",
-      "fotos": 2,
-      "visible": true,
-      "entrega": "2027-01",
-      "titulo": {
-        "es": "Monitor gamer Redragon Jade 27″ GM3CC27, 165 Hz",
-        "ru": "Игровой монитор Redragon Jade 27″ GM3CC27, 165 Гц"
-      },
-      "estado": {
-        "es": "Excelente",
-        "ru": "Отличное"
-      },
-      "desc": {
-        "es": "Monitor gamer Redragon Jade GM3CC27 de 27 pulgadas: Full HD 1920×1080, 165 Hz, 1 ms, panel VA, AMD FreeSync, HDMI, montaje VESA. Pantalla plana, marco fino, base en V. Estado excelente, funciona perfecto, sin ningún detalle. Comprado en 2025. Lo uso hasta la mudanza: se entrega en enero 2027, se reserva con seña.",
-        "ru": "Игровой монитор Redragon Jade GM3CC27, 27 дюймов: Full HD 1920×1080, 165 Гц, 1 мс, VA-матрица, AMD FreeSync, HDMI, крепление VESA. Плоский экран, тонкая рамка, подставка в форме V. Состояние отличное, работает без нареканий. Куплен в 2025 году. Пользуюсь до переезда: отдам в январе 2027, бронь с задатком."
-      },
-      "medidas": "62×46×20",
-      "peso": 5,
-      "transporte": "auto",
-      "anio": 2025,
-      "probar": true,
-      "usdt": 114
-    },
-    {
-      "id": "02",
-      "cat": "electronica",
-      "precio": 120000,
-      "status": "reservado",
-      "fotos": 4,
-      "visible": true,
-      "entrega": "2027-01",
-      "titulo": {
-        "es": "Monitor Samsung 24″ F24T350FH + brazo de escritorio",
-        "ru": "Монитор Samsung 24″ F24T350FH + настольный кронштейн"
-      },
-      "estado": {
-        "es": "Excelente",
-        "ru": "Отличное"
-      },
-      "desc": {
-        "es": "Monitor Samsung F24T350FH de 24 pulgadas: Full HD 1920×1080, 75 Hz, panel IPS, HDMI y VGA. Con su base original y, de regalo, un brazo de escritorio para monitor (sirve para 24″ y 27″). Estado excelente, funciona perfecto, sin ningún detalle. Lo uso hasta la mudanza: se entrega en enero 2027, se reserva con seña.",
-        "ru": "Монитор Samsung F24T350FH, 24 дюйма: Full HD 1920×1080, 75 Гц, IPS, HDMI и VGA. С родной подставкой и в подарок настольный кронштейн для монитора (подходит для 24″ и 27″). Состояние отличное, работает без нареканий. Пользуюсь до переезда: отдам в январе 2027, бронь с задатком."
-      },
-      "medidas": "54×41×18",
-      "peso": 3.5,
-      "transporte": "auto",
-      "anio": 2025,
-      "probar": true,
-      "usdt": 72
-    },
-    {
-      "id": "16",
-      "cat": "deportes",
-      "precio": 140000,
-      "status": "disponible",
-      "fotos": 3,
-      "visible": true,
-      "titulo": {
-        "es": "Bicicleta plegable Tomaselli rodado 20 + inflador y candado",
-        "ru": "Складной велосипед Tomaselli, колёса 20″ + насос и замок"
-      },
-      "estado": {
-        "es": "Con detalles de uso",
-        "ru": "Следы использования"
-      },
-      "desc": {
-        "es": "Bicicleta plegable Tomaselli rodado 20, negra, talle M, con portaequipaje y pie de apoyo. Anda bien. Tiene detalles de uso: algo de óxido en algunas partes, raspones y un puño de goma algo gastado. Incluye inflador y candado. Disponible ya.",
-        "ru": "Складной велосипед Tomaselli, колёса 20″, чёрный, размер M, с багажником и подножкой. Едет хорошо. Есть следы использования: местами ржавчина, царапины, одна резиновая ручка потёрта. В комплекте насос и замок. Можно забрать уже сейчас."
-      },
-      "medidas": "80×35×65",
-      "peso": 14,
-      "transporte": "auto",
-      "anio": 2025,
-      "probar": true,
-      "usdt": 84
-    },
-    {
-      "id": "24",
-      "cat": "electronica",
-      "precio": 90000,
-      "status": "vendido",
-      "fotos": 5,
-      "visible": true,
-      "titulo": {
-        "es": "Proyector Wanbo Mini Pro + pantalla + trípode",
-        "ru": "Проектор Wanbo Mini Pro + экран + тренога"
-      },
-      "estado": {
-        "es": "Buen estado",
-        "ru": "Хорошее"
-      },
-      "desc": {
-        "es": "Kit de 3 piezas: proyector Wanbo Mini Pro, pantalla de proyección y trípode telescópico. Según el fabricante: 720p (1280×720), 250 lúmenes ANSI, parlante de 3 W, HDMI, USB, salida de 3,5 mm, Wi-Fi y Bluetooth. Con control remoto y fuente; todo funciona.",
-        "ru": "Комплект из трёх вещей: проектор Wanbo Mini Pro, проекционный экран и телескопическая тренога. По данным производителя: 720p (1280×720), 250 ANSI-люмен, динамик 3 Вт, HDMI, USB, выход 3,5 мм, Wi-Fi и Bluetooth. С пультом и блоком питания, всё работает."
-      },
-      "medidas": "21×16×9 + 65×12×12",
-      "peso": 3,
-      "transporte": "auto",
-      "anio": 2024,
-      "probar": true
-    },
-    {
-      "id": "40",
-      "cat": "hogar",
-      "precio": 18000,
-      "status": "disponible",
-      "fotos": 2,
-      "visible": true,
-      "titulo": {
-        "es": "Colchón de espuma 200 × 80 × 8 cm",
-        "ru": "Поролоновый матрас 200 × 80 × 8 см"
-      },
-      "estado": {
-        "es": "Muy buen estado",
-        "ru": "Хорошее"
-      },
-      "desc": {
-        "es": "Colchón de espuma de una plaza, 200 × 80 cm, 8 cm de alto, con funda beige. Liviano, ideal para invitados o para el piso. Comprado en 2026.",
-        "ru": "Поролоновый матрас 200 × 80 см, толщина 8 см, в бежевом чехле. Лёгкий, подойдёт для гостей или на пол. Куплен в 2026 году."
-      },
-      "medidas": "200×80×8",
-      "peso": 3,
-      "transporte": "auto",
-      "anio": 2026,
-      "usdt": 11
-    },
-    {
-      "id": "28",
-      "cat": "hogar",
-      "precio": 70000,
-      "status": "vendido",
-      "fotos": 3,
-      "visible": true,
-      "titulo": {
-        "es": "Silla gamer Dyvan 73210, blanca",
-        "ru": "Игровое кресло Dyvan 73210, белое"
-      },
-      "estado": {
-        "es": "Regular: el cuero sintético del asiento está agrietado",
-        "ru": "Среднее: на сиденье потрескался кожзам"
-      },
-      "desc": {
-        "es": "Silla gamer / de escritorio Dyvan 73210, blanca y negra, reclinable, con apoyapiés retráctil, almohadón cervical y lumbar. Mecanismos y ruedas funcionan bien. El cuero sintético del asiento está agrietado en la parte delantera (ver fotos); respaldo y apoyabrazos en buen estado. Comprada en enero de 2026.",
-        "ru": "Игровое / офисное кресло Dyvan 73210, бело-чёрное, с откидной спинкой, выдвижной подставкой для ног, подушками под шею и поясницу. Механизмы и колёса работают. Кожзам на сиденье спереди потрескался (см. фото), спинка и подлокотники в хорошем состоянии. Куплено в январе 2026 года."
-      },
-      "medidas": "65×65×120",
-      "peso": 18,
-      "transporte": "auto",
-      "anio": 2026
-    },
-    {
-      "id": "60",
-      "cat": "hogar",
-      "precio": 25000,
-      "status": "vendido",
-      "fotos": 5,
-      "visible": true,
-      "titulo": {
-        "es": "Organizador colgante IKEA SKUBB 6 estantes + 6 cajas SKUBB",
-        "ru": "Подвесной органайзер IKEA SKUBB на 6 полок + 6 коробок SKUBB"
-      },
-      "estado": {
-        "es": "Muy buen estado",
-        "ru": "Хорошее"
-      },
-      "desc": {
-        "es": "Organizador de tela IKEA SKUBB para colgar en el placard, 6 estantes, gris oscuro, 35 × 45 × 125 cm, se cuelga del barral con abrojos. Más el juego de 6 cajas SKUBB blancas para cajones: 2 de 28 × 28 × 13, 2 de 28 × 14 × 13 y 2 de 14 × 14 × 13 cm; tienen cierre en la base y se pliegan. IKEA no vende en Argentina. Todo junto.",
-        "ru": "Тканевый органайзер IKEA SKUBB для шкафа на 6 полок, тёмно-серый, 35 × 45 × 125 см, вешается на штангу на липучках. Плюс набор из 6 белых коробок SKUBB для ящиков: 2 шт. 28 × 28 × 13, 2 шт. 28 × 14 × 13 и 2 шт. 14 × 14 × 13 см, на дне молния, складываются. В Аргентине IKEA не продаётся. Всё вместе."
-      },
-      "links": [
-        {
-          "es": "Organizador SKUBB 6 compartimientos (IKEA Chile)",
-          "ru": "Органайзер SKUBB на 6 отделений (IKEA Чили)",
-          "u": "https://www.ikea.com/cl/es/p/skubb-organizador-con-6-compartimientos-gris-oscuro-40400001/"
-        },
-        {
-          "es": "Cajas SKUBB, set de 6 (IKEA Chile)",
-          "ru": "Коробки SKUBB, набор из 6 (IKEA Чили)",
-          "u": "https://www.ikea.com/cl/es/p/skubb-cajas-set-de-6-blanco-00428549/"
-        }
-      ],
-      "medidas": "35×45×125",
-      "peso": 1.5,
-      "transporte": "moto",
-      "anio": 2025
-    }
-  ]
+   ],
+   "medidas": "35×45×125",
+   "peso": 1.5,
+   "transporte": "moto",
+   "anio": 2025
+  }
+ ]
 }
