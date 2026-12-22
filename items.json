@@ -230,7 +230,7 @@
       "cat": "hogar",
       "precio": 75000,
       "usdt": 45,
-      "status": "disponible",
+      "status": "vendido",
       "fotos": 4,
       "visible": true,
       "titulo": {
