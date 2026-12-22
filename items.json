@@ -265,51 +265,41 @@
     {
       "id": "65",
       "cat": "hogar",
-      "precio": 42000,
-      "usdt": 25,
+      "precio": 17000,
+      "usdt": 10,
       "status": "disponible",
       "fotos": 6,
       "visible": true,
       "titulo": {
-        "es": "2 organizadores negros con ruedas: de 5 y 3 estantes",
-        "ru": "2 этажерки с колёсиками: на 5 полок и на 3 полки"
+        "es": "Organizador negro con ruedas, 3 estantes",
+        "ru": "Этажерка с колёсиками, 3 полки"
       },
       "estado": {
         "es": "Muy buen estado",
         "ru": "Хорошее"
       },
       "desc": {
-        "es": "Dos organizadores plásticos negros con manijas, para cocina, baño o lavadero.\n\n• Grande, 5 estantes: 15 USDT. Mide 34 cm de largo, 26 cm de ancho y 126 cm de alto.\n• Chico, 3 estantes: 10 USDT. Mide 34 cm de largo, 24 cm de ancho y 65 cm de alto.\n\nCada uno viene con patas para apoyar en el piso y con 4 ruedas para atornillar. Se pueden llevar juntos o por separado.",
-        "ru": "Две чёрные пластиковые этажерки с ручками, для кухни, ванной или прачечной.\n\n• Большая, 5 полок: 15 USDT. Длина 34 см, ширина 26 см, высота 126 см.\n• Маленькая, 3 полки: 10 USDT. Длина 34 см, ширина 24 см, высота 65 см.\n\nУ каждой есть ножки, чтобы ставить на пол, и 4 колёсика, их можно прикрутить. Можно взять обе или одну."
+        "es": "Organizador plástico negro con manijas, para cocina, baño o lavadero. Tiene 3 estantes y mide 34 cm de largo, 24 cm de ancho y 65 cm de alto. Viene con patas para apoyar en el piso y con 4 ruedas para atornillar. Se desarma.",
+        "ru": "Чёрная пластиковая этажерка с ручками, для кухни, ванной или прачечной. 3 полки, длина 34 см, ширина 24 см, высота 65 см. Есть ножки, чтобы ставить на пол, и 4 колёсика, их можно прикрутить. Разбирается."
       },
-      "medidas": "34×26×126 + 34×24×65",
+      "medidas": "34×24×65",
       "nuevo_fecha": "2026-12",
-      "transporte": "auto",
+      "transporte": "moto",
       "lista": [
-        24,
         22,
-        4,
-        5,
-        21,
-        23
+        21
       ],
       "rotulo": [
         21,
-        22,
-        23,
-        24
-      ],
-      "nota": {
-        "es": "Los dos. Por separado: grande 15 USDT, chico 10 USDT",
-        "ru": "За обе. По отдельности: большая 15 USDT, маленькая 10 USDT"
-      }
+        22
+      ]
     },
     {
       "id": "67",
       "cat": "hogar",
       "precio": 17000,
       "usdt": 10,
-      "status": "disponible",
+      "status": "vendido",
       "fotos": 5,
       "visible": true,
       "titulo": {
