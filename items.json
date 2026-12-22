@@ -2,7 +2,7 @@
   "config": {
     "whatsapp": "5491132471322",
     "telegram": "imdmtrv",
-    "actualizado": "2026-12-20",
+    "actualizado": "2026-12-22",
     "nuevo_fecha": "2026-11",
     "usdt": 1670
   },
@@ -1149,7 +1149,7 @@
       "id": "16",
       "cat": "deportes",
       "precio": 140000,
-      "status": "disponible",
+      "status": "vendido",
       "fotos": 3,
       "visible": true,
       "titulo": {
