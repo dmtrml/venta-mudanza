@@ -1200,7 +1200,7 @@
       "id": "40",
       "cat": "hogar",
       "precio": 18000,
-      "status": "disponible",
+      "status": "vendido",
       "fotos": 2,
       "visible": true,
       "titulo": {
